@@ -1,0 +1,75 @@
+@font-face { font-family: Inter; font-style: normal; font-weight: 500; font-display: swap; src: url('assets/wireframe-4/inter-medium.ttf') format('truetype'); }
+:root { font-family: Arial, Helvetica, sans-serif; color: #080808; background: #fff; font-synthesis: none; --header-height: 124px; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 160px; scrollbar-gutter: stable; }
+body { margin: 0; }
+body.intro-active { overflow: hidden; }
+.intro { position: fixed; inset: 0; z-index: 20; width: 100%; height: 100%; padding: 0; border: 0; background: #fff; cursor: pointer; overflow: hidden; }
+.intro-pattern { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; visibility: hidden; }
+.intro.is-ready .intro-pattern { visibility: visible; }
+.intro-clip { position: absolute; width: 0; height: 0; pointer-events: none; }
+.intro.is-handoff { pointer-events: none; animation: intro-handoff .28s ease-out both; }
+@keyframes intro-handoff { from { opacity: 1; } to { opacity: 0; } }
+.landing-enter .hero, .landing-enter .site-header > *, .landing-enter .name-flight { animation: landing-appear .45s cubic-bezier(.22, .61, .36, 1) both; }
+@keyframes landing-appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 1px solid currentColor; outline-offset: 8px; }
+button:focus-visible { outline: 1px solid currentColor; outline-offset: 8px; }
+.site-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 10; display: flex; align-items: flex-end; justify-content: space-between; padding: 48px 4.86vw 28px; background: #fff; }
+.site-header { isolation: isolate; overflow: hidden; --reveal-size: 0px; }
+.site-header::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100svh; z-index: -1; pointer-events: none; background: #fff url('pattern.png') center / cover no-repeat; opacity: 0; }
+.site-header.is-revealing::before { opacity: 1; -webkit-mask-image: radial-gradient(circle var(--reveal-size) at var(--pointer-x) var(--pointer-y), #000 0 46%, #000000e0 61%, #00000085 79%, transparent 100%); mask-image: radial-gradient(circle var(--reveal-size) at var(--pointer-x) var(--pointer-y), #000 0 46%, #000000e0 61%, #00000085 79%, transparent 100%); }
+.wordmark { display: flex; flex-direction: column; font-size: 16px; line-height: 24px; letter-spacing: 3px; font-weight: 400; }
+/* Align YAN with the Y in VICKY, accounting for the .85 text scale. */
+.wordmark span:last-child { margin-left: calc(1.984em + 10.2px); }
+/* One visible name travels from the hero into the fixed home link. */
+.name-flight { position: fixed; inset: 0; z-index: 11; pointer-events: none; }
+.name-flight span { position: absolute; top: 0; left: 0; display: block; white-space: nowrap; font-weight: 400; transform-origin: top left; }
+.name-morph-active .hero h1, .name-morph-active .wordmark span { opacity: 0; }
+.name-morph-active.name-morph-docked .wordmark span { opacity: 1; }
+.name-morph-docked .name-flight { visibility: hidden; }
+nav { display: flex; align-items: center; gap: 56px; padding-bottom: 1px; }
+nav a, nav button { font-family: inherit; font-size: 16px; line-height: 24px; font-weight: 700; letter-spacing: 3px; }
+nav button { padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+nav a:hover, nav button:hover { opacity: .5; }
+.landing { position: relative; min-height: 100svh; background: #fff url('pattern.png') center / cover no-repeat; --reveal-max: 210px; --reveal-size: 0px; }
+.landing-surface { position: absolute; inset: 0; }
+.landing-surface::before { content: ''; position: absolute; inset: 0; background: #fff; }
+.landing.is-revealing .landing-surface::before { -webkit-mask-image: radial-gradient(circle var(--reveal-size) at var(--pointer-x) var(--pointer-y), transparent 0 46%, #0000001f 61%, #0000007a 79%, #000 100%); mask-image: radial-gradient(circle var(--reveal-size) at var(--pointer-x) var(--pointer-y), transparent 0 46%, #0000001f 61%, #0000007a 79%, #000 100%); }
+.landing-pattern .landing .landing-surface::before { opacity: 0; -webkit-mask-image: none; mask-image: none; }
+.landing-pattern .site-header::before { opacity: 1; -webkit-mask-image: none; mask-image: none; }
+.landing-pattern-fading .landing-surface::before { animation: landing-pattern-cover .55s ease-in-out both; }
+.landing-pattern-fading .site-header::before { animation: landing-pattern-fade .55s ease-in-out both; }
+@keyframes landing-pattern-cover { from { opacity: 0; } to { opacity: 1; } }
+@keyframes landing-pattern-fade { from { opacity: 1; } to { opacity: 0; } }
+.hero { position: absolute; top: 46.7svh; left: 4.86vw; right: 4.86vw; display: flex; align-items: flex-end; gap: 12px; }
+.hero h1 { flex: none; display: flex; flex-direction: column; margin: 0; font-size: clamp(40px, 4.05vw, 88px); line-height: 1.09; letter-spacing: .2em; font-weight: 400; }
+.hero h1 span:last-child { margin-left: 2.664em; }
+.hero p { position: relative; top: -.35em; margin: 0 0 .15em; background: #fff; box-shadow: 0 0 0 .2em #fff; font-size: clamp(15px, 1.1574vw, 25px); line-height: 1.62; letter-spacing: .105em; font-weight: 400; }
+/* Keep the existing text positions and layout slots while reducing their visual size. */
+.wordmark span, .site-header nav a, .site-header nav button, .hero h1 span, .hero p { transform: scale(.85); transform-origin: top left; }
+body.about-open { overflow: hidden; }
+#about-dialog { width: min(640px, calc(100% - 48px)); max-height: calc(100svh - 48px); padding: clamp(28px, 5vw, 64px); border: 1px solid #ddd; color: #080808; background: #fff; }
+#about-dialog::backdrop { background: #ffffffc9; backdrop-filter: blur(6px); }
+#about-dialog form { display: flex; justify-content: flex-end; margin-bottom: 48px; }
+.about-close { border: 0; padding: 8px 0; background: none; font: 700 11px Arial, sans-serif; letter-spacing: 2px; cursor: pointer; }
+#about-dialog h2 { font-size: 16px; font-weight: 400; letter-spacing: 3px; margin: 0 0 30px; }
+#about-dialog p { font-size: clamp(18px, 2vw, 24px); line-height: 1.6; margin: 0 0 40px; }
+#about-dialog > a { font-size: 12px; letter-spacing: .12em; }
+@media (min-width: 2000px) { :root { --header-height: calc(4.1svh + 76px); } .site-header { padding-top: 4.1svh; } nav { gap: 3.24vw; } }
+@media (max-width: 1100px) { nav { gap: 25px; } .hero { flex-wrap: wrap; gap: 25px; } .hero p { flex-basis: 100%; margin-left: 12.73vw; top: 0; line-height: 1.5; } }
+@media (max-width: 600px) {
+  :root { --header-height: 107px; }
+  html { scroll-padding-top: 145px; }
+  .site-header { padding: 24px 6vw; align-items: flex-start; }
+  .wordmark { font-size: 11px; letter-spacing: 2px; line-height: 18px; }
+  .wordmark span:last-child { margin-left: calc(1.984em + 6.8px); }
+  nav { gap: 15px; flex-wrap: wrap; justify-content: flex-end; max-width: 230px; padding-top: 4px; }
+  nav a, nav button { font-size: 10px; line-height: 20px; letter-spacing: 1.5px; }
+  .site-header { min-height: var(--header-height); }
+  .landing { --reveal-max: 160px; }
+  .hero { top: 39svh; left: 6vw; right: 6vw; gap: 30px; }
+  .hero h1 { font-size: 42px; }
+  .hero p { margin-left: 0; font-size: 14px; letter-spacing: .065em; line-height: 1.65; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .intro { display: none; } .landing-enter .hero, .landing-enter .site-header > *, .landing-enter .name-flight { animation: none; } .name-flight { display: none; } .name-morph-active .hero h1, .name-morph-active .wordmark span { opacity: 1; } }
