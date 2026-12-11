@@ -1,0 +1,29 @@
+.rectangle-prototype { overflow-x: clip; }
+.prototype-scroll { position: relative; background: #fff; }
+.prototype-stage { position: sticky; top: 0; height: 100svh; }
+.prototype-viewport { position: absolute; inset: 0; overflow: hidden; user-select: none; -webkit-user-select: none; }
+.prototype-viewport:focus-visible { outline: 1px solid #999; outline-offset: -2px; }
+.prototype-canvas { position: absolute; top: 0; left: 0; width: 6898px; height: 1092px; overflow: hidden; transform-origin: top left; transform: translateX(var(--prototype-travel, 0px)) scale(var(--prototype-scale, 1)); will-change: transform; }
+.prototype-layer, .prototype-targets { position: absolute; inset: 0; }
+.prototype-layer { background: #fff; pointer-events: none; }
+.prototype-underlay { width: 6890px; overflow: hidden; }
+.prototype-cover { mask: url(#prototype-cover-mask); -webkit-mask: url(#prototype-cover-mask); }
+.prototype-slot, .prototype-target { position: absolute; left: calc(var(--x) * 1px); top: calc(var(--y) * 1px); width: calc(var(--w) * 1px); height: calc(var(--h) * 1px); }
+.prototype-panel { background: var(--panel-color, #000); }
+.prototype-canvas.has-active-rectangle .prototype-underlay .prototype-panel:not(.is-active) { background: #000; }
+.prototype-crop { overflow: hidden; }
+.prototype-crop img { position: absolute; display: block; max-width: none; width: var(--crop-w, 100%); height: var(--crop-h, 100%); left: var(--crop-x, 0%); top: var(--crop-y, 0%); }
+img.prototype-slot { display: block; max-width: none; object-fit: cover; }
+.prototype-project-title { color: #fff; font-family: 'Prototype Inter', Inter, Arial, sans-serif; font-size: 96px; font-weight: 400; line-height: 116px; letter-spacing: 0; white-space: nowrap; }
+.prototype-project-title span { display: block; }
+.prototype-pop-image { transform-origin: center; transition: transform 180ms ease-out; }
+.prototype-pop-image.is-active { transform: scale(var(--prototype-pop-scale)); animation: prototype-image-pop 380ms cubic-bezier(.2,.75,.25,1) both; }
+@keyframes prototype-image-pop { 0% { transform: scale(1); } 65% { transform: scale(1.075); } 100% { transform: scale(var(--prototype-pop-scale)); } }
+@media (prefers-reduced-motion: reduce) { .prototype-pop-image, .prototype-pop-image.is-active { animation: none; transition: none; transform: none; } }
+.prototype-targets { pointer-events: none; }
+.prototype-target { appearance: none; padding: 0; border: 0; background: transparent; color: inherit; pointer-events: auto; cursor: pointer; }
+.prototype-target:focus-visible { outline: 3px solid #666; outline-offset: -6px; }
+.prototype-mask-defs { position: absolute; width: 0; height: 0; pointer-events: none; }
+.prototype-stage, .prototype-viewport { overscroll-behavior-x: contain; }
+.rectangle-prototype { --prototype-pop-scale: 1.045; }
+@font-face { font-family: 'Prototype Inter'; font-style: normal; font-weight: 400; font-display: swap; src: url('assets/rectangle-reveal-test/inter-regular.ttf') format('truetype'); }

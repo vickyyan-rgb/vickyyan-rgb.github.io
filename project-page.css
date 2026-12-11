@@ -1,0 +1,21 @@
+html { scroll-padding-top: 80px; }
+body.standalone-project { margin: 0; background: #fff; color: #080808; }
+body.standalone-project.project-dark { background: #000; color: #fff; }
+.project-page-nav { position: fixed; inset: 0 0 auto; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 64px; padding: 18px 4vw; border-bottom: 1px solid #8885; background: inherit; color: inherit; font-size: 11px; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; }
+.project-page-nav a { color: inherit; text-decoration: none; }
+.project-page-nav a:hover { opacity: .6; }
+.project-page-nav a:focus-visible, .project-back:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.project-page-nav > span { text-align: right; }
+.project-page-main { padding-top: 64px; }
+.standalone-project :is(#you-me-we-it, #embodied-cognition, #sketch-a-home, #block-sketch, #block).project-page[open] { margin: 0; padding: 0 4vw; border: 0; }
+.project-page-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 30px; padding: 28px 0 40px; }
+.project-page-heading h1 { margin: 0; font-size: clamp(28px, 3vw, 44px); font-weight: 500; line-height: 1.1; letter-spacing: -.045em; }
+.project-page-heading p { margin: 0; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+.project-page > .project-body { animation: none; }
+.project-page .project-body > *, .project-page figure { min-width: 0; }
+.project-page .case-study-try-me { grid-column: 1 / -1; }
+@media (max-width: 700px) {
+  .project-page .project-cover-wide { min-height: 0; width: 100%; }
+  .project-page-nav { gap: 16px; min-height: 64px; font-size: 9px; letter-spacing: .08em; }
+  .project-page-heading { flex-direction: column; align-items: flex-start; gap: 14px; padding-bottom: 28px; }
+}

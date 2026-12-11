@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rectangle reveal test — Frame 14 / Frame 8</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="rectangle-reveal-test.css">
+  <script src="rectangle-reveal-test.js" defer></script>
+  <link rel="stylesheet" href="site-navigation.css">
+</head>
+<body class="rectangle-prototype">
+  <header class="site-header">
+  <a class="wordmark" href="/?instant=1" aria-label="Vicky Yan, home"><span>VICKY</span><span>YAN</span></a>
+  <nav aria-label="Main navigation">
+    <a href="/?instant=1#design">DESIGN</a>
+    <a href="resume.pdf" target="_blank" rel="noopener">RESUME</a>
+    <a href="play-v2.html">PLAY</a>
+    <a href="about.html">ABOUT</a>
+  </nav>
+</header>
+  <main id="rectangle-test" class="prototype-scroll" aria-label="Horizontal rectangle reveal study">
+    <div class="prototype-stage">
+      <div class="prototype-viewport" tabindex="0" aria-label="Scroll to explore. Move the pointer to reveal color; hover or focus an image to reveal its project. Use left and right arrow keys to move.">
+        <div class="prototype-canvas">
+          <div class="prototype-layer prototype-underlay" data-figma-node="68:263" aria-hidden="true"></div>
+          <div class="prototype-layer prototype-cover" data-figma-node="101:31" aria-hidden="true"></div>
+          <div class="prototype-targets" aria-label="Reveal individual project images"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <svg class="prototype-mask-defs" aria-hidden="true" width="0" height="0">
+    <defs>
+      <radialGradient id="prototype-cursor-gradient">
+        <stop offset="0" stop-color="black" />
+        <stop offset=".46" stop-color="black" />
+        <stop offset=".79" stop-color="black" stop-opacity=".48" />
+        <stop offset="1" stop-color="black" stop-opacity="0" />
+      </radialGradient>
+      <mask id="prototype-cover-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="6898" height="1092" style="mask-type:luminance">
+        <rect width="6898" height="1092" fill="white" />
+        <circle id="prototype-cursor-hole" cx="0" cy="0" r="0" fill="url(#prototype-cursor-gradient)" />
+        <rect id="prototype-rectangle-hole" width="0" height="0" fill="black" />
+        <g id="prototype-foreground-holes" fill="black"></g>
+        <g id="prototype-neighbor-guards" fill="white"></g>
+      </mask>
+    </defs>
+  </svg>
+</body>
+</html>

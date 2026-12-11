@@ -1,0 +1,35 @@
+# Vicky Yan portfolio — V2
+
+Snapshot of the current local portfolio, saved on December 11, 2026.
+
+This branch is a versioned backup, **not a GitHub Pages deployment**. The published
+website remains on `main`. There are no Actions deployment workflows on `v2`.
+Do not merge this branch into `main` or run a Pages deployment unless publication
+is explicitly requested.
+
+## Preview locally
+
+With Node.js installed, run:
+
+```sh
+node server.mjs
+```
+
+Open http://127.0.0.1:3000/?instant=1 in a browser. Stop any other local server using
+port 3000 first. This is the static HTML/CSS/JavaScript version of the portfolio;
+no dependency installation or build step is required.
+
+## Contents
+
+- Current homepage and horizontal Design gallery interactions.
+- Play V1, Play V2, About, resume, and project case studies, including NMDP and HyperSquare.
+- Local image, font, and video assets, plus retained interaction experiment pages.
+- `snapshot-manifest.json`: SHA-256 checksums for every copied website file and
+  the existing external media references.
+
+Files are preserved as they are in the local preview. Some project media is
+already hosted on vickytongyan.com or GitHub Releases and remains linked there;
+the corresponding URLs are recorded in the manifest. This snapshot does not
+change those services. Debug screenshots, server logs, and extracted research
+text files are omitted. Earlier application source remains in the `main` branch
+and parent history; the previously archived animation remains on its archive branch.
