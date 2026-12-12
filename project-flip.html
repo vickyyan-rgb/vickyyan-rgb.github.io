@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flip — Vicky Yan</title>
+  <meta name="description" content="A split-flap scoreboard that follows a VALORANT match, so the score can be read from across the room. An ambient display case study by Vicky Yan.">
+  <link rel="stylesheet" href="site-navigation.css"><link rel="stylesheet" href="flip-case-study.css"><link rel="stylesheet" href="case-study-flow.css">
+  <script src="design-projects.js" defer></script><script src="project-navigation.js" defer></script><script src="case-study-flow.js" defer></script><script src="flip-case-study.js" defer></script><script src="project-page.js" defer></script>
+</head>
+<body class="flip-case">
+  <header class="site-header"><a class="wordmark" href="/?instant=1" aria-label="Vicky Yan, home"><span>VICKY</span><span>YAN</span></a><nav aria-label="Main navigation"><a href="/?instant=1#design" aria-current="page">DESIGN</a><a href="resume.pdf" target="_blank" rel="noopener">RESUME</a><a href="play-v2.html">PLAY</a><a href="about.html">ABOUT</a></nav></header>
+  <main class="project-page-main"><article id="flip">
+    <header class="flip-opening" id="overview">
+      <p class="flip-eyebrow">Flip / Ambient display / 2026</p>
+      <h1>Light for the moment.<br>Digits for the score.</h1>
+      <p class="flip-dek">A split-flap scoreboard that follows a VALORANT match, so the score can be read from across the room.</p>
+      <div class="flip-byline"><span>Vicky Yan · UC Berkeley</span><a href="#experience">Watch it run <span aria-hidden="true">↓</span></a></div>
+    </header>
+
+    <div class="flip-hero" aria-label="Flip, the finished prototype">
+      <div class="flip-hero-top"><span class="flip-brand"><i aria-hidden="true"></i>Flip</span><span>Final prototype</span></div>
+      <div class="flip-hero-art"><img src="assets/flip/hero-cutout.png" alt="A white desktop box with four black split-flap digits reading 03 and 11, and a small team display at each end" width="1800" height="864"></div>
+      <div class="flip-hero-bottom"><span>Four split-flap digits, two team displays, one strip of light.</span><span>Shown mid-match: 03 : 11.</span></div>
+    </div>
+
+    <div class="flip-reading flip-intro flip-reveal">
+      <p class="flip-lead">I wanted to follow a VALORANT match from across the room.</p>
+      <p>Inspired by split-flap departure boards, I built a desktop scoreboard that reads match data and turns it into two signals. Mechanical digits hold the round score. A brief pulse of light marks each kill. Two small displays at the ends show which teams are playing.</p>
+      <dl class="flip-meta"><div><dt>Timeline</dt><dd>November–December 2026</dd></div><div><dt>Team</dt><dd>Individual project</dd></div><div><dt>Focus</dt><dd>Mechanism, electronics,<br>firmware &amp; interaction</dd></div><div><dt>Outcome</dt><dd>Working desktop prototype</dd></div></dl>
+      <p class="flip-role"><strong>My contribution</strong> — I designed and printed the flap mechanism and housing, wired the electronics, and built the firmware and the phone page that runs a match.</p>
+    </div>
+    <nav class="chapter-nav" aria-label="Case study chapters"><a href="#overview">OVERVIEW</a><a href="#concept">01 / CONCEPT</a><a href="#mechanism">02 / MECHANISM</a><a href="#electronics">03 / ELECTRONICS</a><a href="#experience">04 / EXPERIENCE</a><a href="#reflection">REFLECTION</a></nav>
+
+    <section class="flip-chapter" id="concept">
+      <div class="flip-reading flip-reveal"><p class="flip-eyebrow">01 / The concept</p><h2>What deserves a glance?</h2><p>A match produces events at very different speeds. A kill is over in a second. A round score changes far less often and matters until the next one. I gave each event a signal that lasts as long as it is relevant.</p><p>This changed the design question from “How do I show everything that happens?” to “What is worth looking up for?”</p></div>
+      <div class="flip-statement flip-reveal"><span class="flip-eyebrow">Design question</span><p>How might a match stay readable at a glance—<em>without asking to be watched?</em></p></div>
+      <div class="flip-decisions flip-reveal">
+        <div class="flip-decision-head"><span>What happens</span><span>How Flip shows it</span></div>
+        <div><h3>A player is eliminated.</h3><p><strong>Momentary light.</strong> A pulse runs along the edge. Red marks the side that got the kill.</p></div>
+        <div><h3>A team wins the round.</h3><p><strong>Persistent score.</strong> Four split-flap digits turn together and settle on the new score.</p></div>
+        <div><h3>A map ends.</h3><p><strong>Player statistics.</strong> The displays name each player while the digits show kills, deaths and assists.</p></div>
+      </div>
+      <div class="flip-reading flip-reveal"><h3>From tokens to split flaps.</h3><p>I first compared a token-drop counter with a split-flap display. Dropping a token made each round tangible, but resetting the stacks between matches would need a second mechanism. Four reusable digits kept the physical movement and could switch between a round score and a player’s statistics.</p></div>
+      <figure class="flip-figure flip-drawing flip-reveal"><img src="assets/flip/exploded-assembly.png" alt="Exploded line drawing of Flip showing the two-piece housing, control boards, four drum modules, two displays, the light strip and the faceplate" width="1600" height="1563" loading="lazy"><figcaption>Exploded assembly · 1 Housing, 2 Control boards, 3 Flaps and cradles, 4 Stepper motors, 5 Team displays, 6 Light strip, 7 Faceplate.</figcaption></figure>
+    </section>
+
+    <section class="flip-chapter" id="mechanism">
+      <div class="flip-reading flip-reveal"><p class="flip-eyebrow">02 / Making one digit</p><h2>Prove one digit first.</h2><p>A split-flap digit is a drum of hinged flaps. A motor turns the drum, a stop holds the top flap until its pivot has passed, and gravity drops it to show the next numeral. Before building four, I needed one that released cleanly and read as a single number.</p></div>
+      <div class="flip-shots">
+        <figure class="flip-reveal"><img src="assets/flip/process-open-holder.jpg" alt="An open grey holder with a bare axle and a stepper motor mounted on its side" width="544" height="680" loading="lazy"><figcaption><span class="flip-micro">01 / Shop test</span><h3>Check the pivot.</h3><p>An open holder exposed the axle, so I could turn the drum by hand and see where the flaps caught.</p></figcaption></figure>
+        <figure class="flip-reveal"><img src="assets/flip/process-seam.jpg" alt="A hand holding a black flap drum with a white numeral split across two flaps" width="720" height="900" loading="lazy"><figcaption><span class="flip-micro">02 / Shop test</span><h3>Tighten the seam.</h3><p>A smaller pivot disc and longer flaps brought the two halves of each numeral closer together.</p></figcaption></figure>
+        <figure class="flip-reveal"><img src="assets/flip/process-motor.jpg" alt="A single split-flap digit in its holder, driven by a stepper motor on the workbench" width="544" height="680" loading="lazy"><figcaption><span class="flip-micro">03 / Shop test</span><h3>Test under motor drive.</h3><p>The next holder carried a loaded drum and a 5 V stepper, so I could watch how each flap released and settled.</p></figcaption></figure>
+      </div>
+      <div class="flip-reading flip-reveal"><h3>Numerals that sit flush.</h3><p>In the slicer, the axle overhang and the loose numeral inserts turned out to be separate problems. I flattened the underside of the axle, and split each flap into two glued halves so the white inlay sits level with the black face.</p></div>
+    </section>
+
+    <section class="flip-chapter" id="electronics">
+      <div class="flip-reading flip-reveal"><p class="flip-eyebrow">03 / Bringing it together</p><h2>Test each output, then integrate.</h2><p>I drew the signal paths before wiring anything. A Feather ESP32 handles Wi-Fi and the two displays. An I²C expander gives the four motor drivers their own control lines, and one addressable strip lights both sides.</p></div>
+      <div class="flip-flow flip-reveal" aria-label="Match data becomes three outputs">
+        <div><span class="flip-micro">Input</span><h3>Match data</h3><p>Round scores, kills and player statistics from the GRID esports API, over Wi-Fi.</p></div>
+        <div><span class="flip-micro">Process</span><h3>ESP32 Feather</h3><p>Checks the data and times each output during a replay or a live match.</p></div>
+        <div><span class="flip-micro">Output</span><dl><div><dt>Split-flap digits</dt><dd>Round score</dd></div><div><dt>LED strip</dt><dd>Elimination pulse</dd></div><div><dt>Two displays</dt><dd>Team or player</dd></div></dl></div>
+      </div>
+      <div class="flip-decisions flip-reveal">
+        <div class="flip-decision-head"><span>What happened</span><span>What changed</span></div>
+        <div><h3>A motor warmed up without turning.</h3><p>I went back to one driver and one step sequence at a time until I found the stall.</p></div>
+        <div><h3>Four motors need sixteen control lines.</h3><p>An MCP23017 expander drives them over two wires, leaving the Feather’s pins for Wi-Fi, the displays and the light.</p></div>
+        <div><h3>No match was live for the demo.</h3><p>The board replays a recorded match, which also gave me known scores to check against.</p></div>
+        <div><h3>The drums cannot sense where they are.</h3><p>Before each run, a phone page asks what the flaps show and counts from there to 00:00.</p></div>
+      </div>
+      <figure class="flip-figure flip-reveal"><img src="assets/flip/bench-integration.jpg" alt="Four split-flap digits in a row on a workbench with a small lit display at each end and a red glow at the left" width="1280" height="600" loading="lazy"><figcaption>Integration bench · Four drums, both displays and the strip running together for the first time.</figcaption></figure>
+      <div class="flip-pair">
+        <figure class="flip-figure flip-reveal"><img src="assets/flip/bench-breadboard.jpg" alt="Breadboard wiring between the Feather, the expander and the motor drivers" width="816" height="544" loading="lazy"><figcaption>Feather, expander and motor drivers on the breadboard.</figcaption></figure>
+        <figure class="flip-figure flip-reveal"><img src="assets/flip/bench-displays.jpg" alt="Two small colour displays lit on the workbench" width="816" height="544" loading="lazy"><figcaption>Both displays powered before they were mounted beside the drums.</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="flip-chapter" id="experience">
+      <div class="flip-reading flip-reveal"><p class="flip-eyebrow">04 / The experience</p><h2>A pulse, then a score.</h2><p>Flip connects three moments in a match. Each has its own output, and only the score stays.</p></div>
+      <div class="flip-moments flip-reveal">
+        <div class="flip-step-buttons" role="tablist" aria-label="Three moments in a match"><button id="step-kill" type="button" role="tab" aria-selected="true" aria-controls="panel-kill" data-step="kill">01 <span>Kill</span></button><button id="step-round" type="button" role="tab" aria-selected="false" aria-controls="panel-round" tabindex="-1" data-step="round">02 <span>Round</span></button><button id="step-map" type="button" role="tab" aria-selected="false" aria-controls="panel-map" tabindex="-1" data-step="map">03 <span>Map end</span></button></div>
+        <div class="flip-step-panel" id="panel-kill" role="tabpanel" aria-labelledby="step-kill" tabindex="0" data-tone="red"><span class="flip-micro">Elimination / Momentary</span><h3>A pulse along<br>the top edge.</h3><p>The strip flashes when a player is eliminated. Red marks the side that got the kill, and a moment later the light is gone.</p><div class="flip-prompt"><span>The question it answers</span><p>Did something just happen?</p></div></div>
+        <div class="flip-step-panel" id="panel-round" role="tabpanel" aria-labelledby="step-round" tabindex="0" data-tone="green" hidden><span class="flip-micro">Round win / Persistent</span><h3>Four drums turn,<br>then hold.</h3><p>All four digits turn together and settle on the new round score. Nothing else moves until the next round ends.</p><div class="flip-prompt"><span>The question it answers</span><p>What is the score right now?</p></div></div>
+        <div class="flip-step-panel" id="panel-map" role="tabpanel" aria-labelledby="step-map" tabindex="0" hidden><span class="flip-micro">Map recap / Detail</span><h3>The score becomes<br>K / D / A.</h3><p>Between maps, the displays show each player in turn while three digits show their kills, deaths and assists.</p><div class="flip-prompt"><span>The question it answers</span><p>How did each player do?</p></div></div>
+        <p class="flip-demo-note">Case study walkthrough · The video below shows the first two moments.</p>
+      </div>
+      <div class="video-panel flip-video flip-reveal"><video controls muted loop playsinline preload="metadata" poster="assets/flip/flip-demo-poster.jpg" aria-label="Flip prototype demo" src="assets/flip/flip-demo.mp4"></video><p class="flip-note">Prototype demo · Replaying a recorded match. Unmute to hear the flaps.</p></div>
+      <figure class="flip-figure flip-reveal"><img src="assets/flip/final-prototype.jpg" alt="The finished Flip prototype: a white box with four split-flap digits reading 03 and 11 and a team display at each end" width="2000" height="1026" loading="lazy"><figcaption>Final prototype · EDward Gaming 03 : 11 Team Heretics.</figcaption></figure>
+      <div class="flip-reading flip-reveal"><h3>Run it from a phone.</h3><p>The board hosts its own Wi-Fi network and a small control page. I pick a live match or type the ID of a finished one, tell the page what the flaps currently show, check that all four read zero, and start. The same page pauses, resumes and ends the show.</p></div>
+      <div class="video-panel flip-video flip-reveal"><video controls muted loop playsinline preload="metadata" poster="assets/flip/flip-control-poster.jpg" aria-label="Flip control page walkthrough" src="assets/flip/flip-control.mp4"></video><p class="flip-note">Control page walkthrough · Screen recording with simulated board responses.</p></div>
+    </section>
+
+    <section class="flip-chapter" id="reflection">
+      <div class="flip-reading flip-reveal"><p class="flip-eyebrow">Reflection / What comes next</p><h2>Design for a quick read.</h2><p class="flip-lead">Legibility mattered more than animation.</p><p>A narrow flap seam and steady numerals did more for a glance across the room than any extra motion, and most of the mechanical work went into those two things. Testing one flap, one motor and one driver before combining them is what kept the full row possible to debug.</p><h3>What I built.</h3><p>A working desktop prototype: four stepper-driven split-flap digits, two small displays and an LED strip in a white housing, driven by an ESP32 that reads match data over Wi-Fi. It has been run as a replay of a recorded match. It has not been tested against a live match, and it has no position sensing, so the flaps are zeroed by hand before each run.</p><h3>What I would change next.</h3><p>Add position sensing so each drum can find home and recover after a missed step. Then test the score and the light with viewers at different distances, to learn how far away the display still reads.</p></div>
+      <div class="flip-endnote flip-reading"><p>Designed and built by Vicky Yan.<br>UC Berkeley · Fall 2026.</p><details><summary>Project documentation</summary><p>Based on the process journal, system diagrams and bench recordings from the build.</p><a href="https://miro.com/app/board/uXjVHrRMT2g=/" target="_blank" rel="noopener">Process journal ↗</a><a href="https://flapbench-vct-assembly.xd-jasonc-c.chatgpt.site/assembly" target="_blank" rel="noopener">3D assembly viewer ↗</a></details></div>
+    </section>
+  </article></main>
+</body></html>

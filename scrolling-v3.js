@@ -19,7 +19,7 @@
     nmdp: 'assets/wireframe-4/image-15.png',
     hypersquare: 'assets/wireframe-4/image-20.png',
     circular: 'assets/wireframe-4/image-19.png',
-    ring: 'assets/rectangle-reveal-test/frame-14-image36.png'
+    flip: 'assets/flip/gallery-silhouette.png'
   };
   const playBox = { x: 9739, y: 140, w: 260, h: 952 };
   const slots = [
@@ -39,7 +39,7 @@
     { id: '90:500', panel: true, ...playBox },
     { id: '90:514', text: 'PLAY→', ...playBox },
     { id: '101:28', image: 'circular', x: 1876, y: 135, w: 1463, h: 976 },
-    { id: '118:119', image: 'ring', x: 8312, y: 534, w: 469, h: 383 }
+    { id: '118:119', image: 'flip', x: 8308, y: 472, w: 800, h: 254 }
   ];
   const projects = window.designProjects;
   const setBox = (node, slot) => {

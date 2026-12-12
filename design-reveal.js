@@ -29,7 +29,7 @@
     '90:502': ['118:161', 'imgImage15'], '90:510': ['118:162', 'imgImage15'],
     '90:511': ['118:163', 'imgImage26'], '90:500': ['118:164'],
     '90:514': ['118:165'], '101:28': ['118:166', 'imgImage19'],
-    '118:119': ['118:167', 'imgImage36']
+    '118:119': ['118:167']
   };
   for (const node of originalSlots) {
     const [id, asset] = layerMapping[node.dataset.figmaNode];
@@ -76,7 +76,9 @@
     { id: '118:189', asset: 'imgImage37', project: 'block-sketch', x: 305, y: 270, w: 441, h: 683 },
     { id: '118:187', asset: 'imgImage35', project: 'you-me-we-it', x: 1876, y: 305, w: 1453, h: 594, crop: { w: 100.02, h: 163.13, x: -.01, y: -26.43 } },
     { id: '118:190', asset: 'imgImage38', project: 'embodied-cognition', x: 3628, y: 354, w: 881, h: 470 },
-    { id: '118:186', asset: 'imgImage16', project: 'nmdp', x: 5323, y: 313, w: 999, h: 558, crop: { w: 100.11, h: 100.72, x: -.05, y: -.72 } }
+    { id: '118:186', asset: 'imgImage16', project: 'nmdp', x: 5323, y: 313, w: 999, h: 558, crop: { w: 100.11, h: 100.72, x: -.05, y: -.72 } },
+    // Flip keeps its own artwork folder; the lit front elevation sits exactly over the white one.
+    { id: 'flip-color', src: 'assets/flip/gallery-color.png', project: 'flip', x: 8308, y: 472, w: 800, h: 254 }
   ];
   for (const slot of foreground) {
     const node = document.createElement(slot.crop ? 'div' : 'img');
@@ -84,7 +86,7 @@
     node.dataset.figmaNode = slot.id;
     setBox(node, slot);
     const image = slot.crop ? document.createElement('img') : node;
-    image.src = `${imageRoot}${slot.asset}.png`;
+    image.src = slot.src || `${imageRoot}${slot.asset}.png`;
     image.alt = '';
     image.draggable = false;
     if (slot.crop) {
@@ -129,7 +131,7 @@
   const imageProjects = {
     '90:498': 'block-sketch', '90:506': 'you-me-we-it', '101:28': 'you-me-we-it',
     '90:499': 'embodied-cognition', '90:502': 'nmdp', '90:510': 'nmdp',
-    '90:511': 'hypersquare', '118:119': 'circular-study'
+    '90:511': 'hypersquare', '118:119': 'flip'
   };
   const projectBoxes = new Map(window.designProjects.map(project => [project.slug, {
     ...project,

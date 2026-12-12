@@ -9,6 +9,81 @@
       "sha256": "5eb41c605db395007a527500227559bfb9eb86a0d6a3ca3c50acc831f6d22b03"
     },
     {
+      "path": "assets/flip/bench-breadboard.jpg",
+      "bytes": 105673,
+      "sha256": "4303ecfb810b043489c4271a0898891203e4e2cf73e3d29f21497c88845b1afb"
+    },
+    {
+      "path": "assets/flip/bench-displays.jpg",
+      "bytes": 60893,
+      "sha256": "0988be57f24d1188b4610a877bee1dba7804f7c416f32ab61ce6581e5e75bbbc"
+    },
+    {
+      "path": "assets/flip/bench-integration.jpg",
+      "bytes": 129305,
+      "sha256": "e1e5b2398634d194c805fa4c938c4adf012b5c265f3cc2fd0db25b523c08e7bb"
+    },
+    {
+      "path": "assets/flip/exploded-assembly.png",
+      "bytes": 82549,
+      "sha256": "fc0401a9c6451f6db4a2432a803addc876dae49bc0b505a9f2a00126d4b9a9a6"
+    },
+    {
+      "path": "assets/flip/final-prototype.jpg",
+      "bytes": 140895,
+      "sha256": "1a6a302d4f2a9cdd053e08405ac627489f265e5c81a60023bd6de99cadc1a002"
+    },
+    {
+      "path": "assets/flip/flip-control-poster.jpg",
+      "bytes": 102700,
+      "sha256": "f6635c07d5cdc1f5c546b51729681222cc9ef227c260d1f071ab84f6118b898e"
+    },
+    {
+      "path": "assets/flip/flip-control.mp4",
+      "bytes": 772783,
+      "sha256": "f6b1385148205cc69120d67ecdbdec04903292076a6b46c586d03a7628eb6f82"
+    },
+    {
+      "path": "assets/flip/flip-demo-poster.jpg",
+      "bytes": 36485,
+      "sha256": "8a5ba566163d5b4b95bc342370508e4c97181ed528327836a9f7cedfa98ec15b"
+    },
+    {
+      "path": "assets/flip/flip-demo.mp4",
+      "bytes": 6069310,
+      "sha256": "f48e94783d263d6365eac303c4e89ebdae28bfa1dc9267878d2857e8faf2f7f4"
+    },
+    {
+      "path": "assets/flip/gallery-color.png",
+      "bytes": 49072,
+      "sha256": "26afc8fc9c8e479ca63f8c933ca4f64469ef31a85e6b17d7f0f8b5d2507d6243"
+    },
+    {
+      "path": "assets/flip/gallery-silhouette.png",
+      "bytes": 24185,
+      "sha256": "69977e6b7a0bd004f58c7b02d9f847f605b5c09edabfe4349e1daf169d92b764"
+    },
+    {
+      "path": "assets/flip/hero-cutout.png",
+      "bytes": 1046470,
+      "sha256": "96753ec1a6c5b6963119771826ba57963c64a2935d680ef0da02221459b52815"
+    },
+    {
+      "path": "assets/flip/process-motor.jpg",
+      "bytes": 52212,
+      "sha256": "f5eeb0d6a6f3ce7e2220841085eaa6b7e4bf1f62d9eeac04f6ec67faa19583d9"
+    },
+    {
+      "path": "assets/flip/process-open-holder.jpg",
+      "bytes": 64312,
+      "sha256": "7835370e659d517e3d912029fa9416ef1f75b198b12cc817dda4176f3f0aab6f"
+    },
+    {
+      "path": "assets/flip/process-seam.jpg",
+      "bytes": 37316,
+      "sha256": "1ddc2affa9778d343c5ddabcdb13792749d7cd98479f1417c47cb28bdde5ace7"
+    },
+    {
       "path": "assets/fonts/inter-thin.woff2",
       "bytes": 109548,
       "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973"
@@ -420,13 +495,13 @@
     },
     {
       "path": "design-projects.js",
-      "bytes": 1961,
-      "sha256": "b1b53f68c94daec6530b3b4bd8cd597b3316388ab56a87408d7b86ee1d2a0699"
+      "bytes": 1965,
+      "sha256": "cef1e61b77798977a789d89cd4f31a5470bd3fd9156a347a23a0568e26c7d0de"
     },
     {
       "path": "design-reveal.js",
-      "bytes": 13395,
-      "sha256": "332a8c7b5ba2d851c1401aa240dcd7c5d97e2b8b12523f8d3010a8d16cde3f9d"
+      "bytes": 13596,
+      "sha256": "74e589ab0b871be24328bd85d8a7d591f1331af07f0f142c0072ced6901e2606"
     },
     {
       "path": "design-stack-test.html",
@@ -447,6 +522,16 @@
       "path": "directory.js",
       "bytes": 1343,
       "sha256": "a4f407faaf69b4180dae6cf8247487bad7611b5633bd9e5dd480d448d361a371"
+    },
+    {
+      "path": "flip-case-study.css",
+      "bytes": 11193,
+      "sha256": "09f2aeb5b5baebea8de6a29afa2bd6647506279ced6f0b0adbb6013e697317d2"
+    },
+    {
+      "path": "flip-case-study.js",
+      "bytes": 1494,
+      "sha256": "89ab6782d3a1cbb57bd1a950d507797a01def9f767eaf5515588a1fc7780ea1c"
     },
     {
       "path": "hypersquare-case-study.css",
@@ -549,6 +634,11 @@
       "sha256": "5f597ccfc5b92de62aa86db303de845b4d77901da4a00ed1551c4afea5fd566e"
     },
     {
+      "path": "project-flip.html",
+      "bytes": 16135,
+      "sha256": "60cbfbfefb3c2e14fcaa1cbd311ffb1e9d7ce4b8042c3a074cbbaa59483ed44c"
+    },
+    {
       "path": "project-hypersquare.html",
       "bytes": 16047,
       "sha256": "5aa8a555b5f422211ee5c8f97709456ee9dd2dee1e51924df62e9f7c69b44001"
@@ -620,8 +710,8 @@
     },
     {
       "path": "scrolling-v3.js",
-      "bytes": 21760,
-      "sha256": "04c114852c76726e2b31c7ffc7c32c3b6777f6ecffaf7e93d9c3e56e384a9422"
+      "bytes": 21745,
+      "sha256": "cfa6baf2caf12b27b89a08451506444263bc9ddd9ae0badb31670522412b1aa6"
     },
     {
       "path": "server.mjs",

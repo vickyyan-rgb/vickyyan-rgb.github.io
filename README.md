@@ -1,6 +1,7 @@
 # Vicky Yan portfolio — V2
 
 Snapshot of the current local portfolio, saved on December 11, 2026.
+The Flip case study was added on December 12, 2026, in the gallery slot that held Dance to Music.
 
 This branch is a versioned backup, **not a GitHub Pages deployment**. The published
 website remains on `main`. There are no Actions deployment workflows on `v2`.
@@ -22,7 +23,7 @@ no dependency installation or build step is required.
 ## Contents
 
 - Current homepage and horizontal Design gallery interactions.
-- Play V1, Play V2, About, resume, and project case studies, including NMDP and HyperSquare.
+- Play V1, Play V2, About, resume, and project case studies, including NMDP, HyperSquare, and Flip.
 - Local image, font, and video assets, plus retained interaction experiment pages.
 - `snapshot-manifest.json`: SHA-256 checksums for every copied website file and
   the existing external media references.

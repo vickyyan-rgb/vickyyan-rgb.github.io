@@ -83,16 +83,17 @@ window.designProjects = [
   {
     "rectangle": 19,
     "panel": "118:121",
-    "title": "Dance to Music",
+    "title": "Flip",
+    "href": "project-flip.html",
     "mini": {
       "id": "118:141",
       "name": 19,
-      "label": "Dance to Music",
+      "label": "Flip",
       "x": 278,
       "y": 0,
       "w": 35,
       "h": 29
     },
-    "slug": "circular-study"
+    "slug": "flip"
   }
 ];
