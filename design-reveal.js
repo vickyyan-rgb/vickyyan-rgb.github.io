@@ -80,7 +80,7 @@ const webpAssets = new Set(['imgImage35', 'imgImage37', 'imgImage38']);
     { id: '118:190', asset: 'imgImage38', project: 'embodied-cognition', x: 3628, y: 354, w: 881, h: 470 },
     { id: '118:186', asset: 'imgImage16', project: 'nmdp', x: 5323, y: 313, w: 999, h: 558, crop: { w: 100.11, h: 100.72, x: -.05, y: -.72 } },
     // Flip keeps its own artwork folder; the lit front elevation sits exactly over the white one.
-    { id: 'flip-color', src: 'assets/flip/gallery-color.png', project: 'flip', x: 8308, y: 472, w: 800, h: 254 }
+    { id: 'flip-color', src: 'assets/flip/gallery-hover.jpg', project: 'flip', x: 8308, y: 472, w: 800, h: 254 }
   ];
   for (const slot of foreground) {
     const node = document.createElement(slot.crop ? 'div' : 'img');

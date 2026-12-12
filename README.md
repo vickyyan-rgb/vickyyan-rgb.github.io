@@ -3,10 +3,10 @@
 Snapshot of the current local portfolio, saved on December 11, 2026.
 The Flip case study was added on December 12, 2026, in the gallery slot that held Dance to Music.
 
-This branch is a versioned backup, **not a GitHub Pages deployment**. The published
-website remains on `main`. There are no Actions deployment workflows on `v2`.
-Do not merge this branch into `main` or run a Pages deployment unless publication
-is explicitly requested.
+This site is published to vickytongyan.com from `main` by
+`.github/workflows/deploy-pages.yml`, which uploads these static files to GitHub Pages
+as they are (no build step). `v2` holds the same content. The previous Next.js version
+of the site remains in the history of `main`.
 
 ## Preview locally
 

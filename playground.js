@@ -47,37 +47,32 @@ const projects = [
     id: 'battery-park', title: 'Battery Park',
     thumbnail: spread(3), alt: 'Battery Park landscape plan and project introduction', media: spread(3), type: 'image',
     description: 'Reclaiming shorelines: from Dutch fort to sturgeon sanctuary. A landscape study explores the relationship between the waterfront’s history, public space, and ecological restoration.',
-    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings, mapping, and landscape studies',
-    fullProject: `${published}/architecture#battery-park`, spreads: [4, 5, 6, 7].map(spread)
+    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings, mapping, and landscape studies', spreads: [4, 5, 6, 7].map(spread)
   },
   {
     id: 'athletic-centre', title: 'Athletic Centre',
     thumbnail: spread(8), alt: 'Athletic Centre architectural model and project introduction', media: spread(8), type: 'image',
     description: 'An inside job: weaving program and circulation in a Brutalist frame. An adaptive reuse study investigates how new spatial connections can work within an existing building.',
-    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings and physical models',
-    fullProject: `${published}/architecture#athletic-centre`, spreads: [9, 10, 11, 12].map(spread)
+    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings and physical models', spreads: [9, 10, 11, 12].map(spread)
   },
   {
     id: 'schrodingers', title: 'Schrödinger’s',
     thumbnail: spread(13), alt: 'Schrödinger’s architectural model and spatial study', media: spread(13), type: 'image',
     description: 'Architecture held between two simultaneous spatial states. A spatial systems study uses drawing and model-making to explore relationships between structure, openness, and enclosure.',
-    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings and physical models',
-    fullProject: `${published}/architecture#schrodingers`, spreads: [14, 15, 16].map(spread)
+    date: '2024–2025', author: 'Vicky Yan', material: 'Architectural drawings and physical models', spreads: [14, 15, 16].map(spread)
   },
   {
     id: 'dexamenoi-square', title: 'Dexamenoi Square',
     thumbnail: spread(17), alt: 'Hand-drawn studies for Dexamenoi Square in Athens', media: spread(17), type: 'image',
     description: 'Summer studio in Athens: inserting a water layer. A public-space study considers water as a way to connect the square’s everyday use with its urban and cultural setting.',
-    date: '2024–2025', author: 'Vicky Yan', material: 'Hand drawings and architectural studies',
-    fullProject: `${published}/architecture#dexamenoi-square`, spreads: [18, 19].map(spread)
+    date: '2024–2025', author: 'Vicky Yan', material: 'Hand drawings and architectural studies', spreads: [18, 19].map(spread)
   },
   {
     id: 'interactive-study', title: 'Interactive Study',
     thumbnail: '/assets/interactive-study-thumbnail.png', alt: 'Line drawings of projects in the original interactive portfolio study',
     media: 'media/base-photo.jpg', type: 'image',
     description: 'An interactive portfolio study in which pointer movement reveals photographs beneath a field of line drawings, inviting visitors to explore the projects through movement.',
-    date: '2026', author: 'Vicky Yan', material: 'Interactive web canvas, line drawings, photography',
-    fullProject: `${published}/base-photo?instant=1`
+    date: '2026', author: 'Vicky Yan', material: 'Interactive web canvas, line drawings, photography'
   }
 ];
 
