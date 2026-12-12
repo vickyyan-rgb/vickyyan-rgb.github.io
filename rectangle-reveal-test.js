@@ -2,7 +2,7 @@
   // Independent study: the portfolio's gallery and its interaction code are untouched.
   const asset = {
     scanner: 'assets/wireframe-4/image-9.png',
-    scannerPhoto: 'assets/wireframe-10/scanner.png',
+    scannerPhoto: 'assets/wireframe-10/scanner.webp',
     modules: 'assets/wireframe-4/image-11.png',
     nmdp: 'assets/wireframe-4/image-15.png',
     circular: 'assets/wireframe-4/image-19.png',

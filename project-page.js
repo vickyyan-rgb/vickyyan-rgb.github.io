@@ -96,12 +96,11 @@ const videoObserver = new IntersectionObserver(entries => {
     if (isIntersecting && !userPaused.has(video)) playVideo(video);
     else video.pause();
   });
-}, { threshold: .1 });
+}, { threshold: .1, rootMargin: '300px 0px' });
+// Videos load only as they approach the viewport, so a page never downloads every clip at once.
 document.querySelectorAll('video').forEach(video => {
   video.muted = true;
   video.loop = true;
-  video.autoplay = true;
   video.playsInline = true;
-  video.preload = 'metadata';
   videoObserver.observe(video);
 });

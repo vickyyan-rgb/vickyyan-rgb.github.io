@@ -16,8 +16,9 @@ With Node.js installed, run:
 node server.mjs
 ```
 
-Open http://127.0.0.1:3000/?instant=1 in a browser. Stop any other local server using
-port 3000 first. This is the static HTML/CSS/JavaScript version of the portfolio;
+Open http://127.0.0.1:3000/ in a browser to see the intro animation, or
+http://127.0.0.1:3000/?instant=1 to skip it. Set `PORT` to use another port. On Windows,
+double-click `start-preview.bat`, which serves the site on port 3001. This is the static HTML/CSS/JavaScript version of the portfolio;
 no dependency installation or build step is required.
 
 ## Contents
@@ -28,9 +29,10 @@ no dependency installation or build step is required.
 - `snapshot-manifest.json`: SHA-256 checksums for every copied website file and
   the existing external media references.
 
-Files are preserved as they are in the local preview. Some project media is
-already hosted on vickytongyan.com or GitHub Releases and remains linked there;
-the corresponding URLs are recorded in the manifest. This snapshot does not
+Project images and videos that were previously linked from vickytongyan.com or
+GitHub Releases are now bundled in `media/` as compressed copies (images at most
+2000 px, videos 720p H.264 with fast start), so the preview works offline. The
+original URLs remain recorded in the manifest. This snapshot does not
 change those services. Debug screenshots, server logs, and extracted research
 text files are omitted. Earlier application source remains in the `main` branch
 and parent history; the previously archived animation remains on its archive branch.

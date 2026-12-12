@@ -53,18 +53,19 @@ img.v3-slot { display: block; object-fit: cover; max-width: none; pointer-events
 .v3-pop-art {transform-origin:center;transition:transform 220ms cubic-bezier(.2,.8,.2,1);pointer-events:none;}
 .v3-pop-art.is-popped {transform:scale(1.08);}
 @media(prefers-reduced-motion:reduce){.v3-pop-art{transition:none;}}
-/* Dock-style project miniatures: lift the hovered item and make room around it. */
+/* Dock-style project miniatures: the current project stays 30% larger; hover lifts others the same amount. */
+.v3-map-plane .v3-jump { transform-origin: center bottom; transition: transform 180ms cubic-bezier(.2,.75,.2,1), box-shadow 150ms ease; }
+.v3-map-plane .v3-jump[aria-current="true"] { transform: scale(1.3); z-index: 1; }
+.v3-map-plane .v3-jump[aria-current="true"] .v3-jump-label { transform: translateX(-50%) scale(calc(1 / 1.3)); transform-origin: top center; }
+.v3-map-plane:not(:has(.v3-jump:hover)) .v3-jump:has(~ .v3-jump[aria-current="true"]) { transform: translateX(-10px); }
+.v3-map-plane:not(:has(.v3-jump:hover)) .v3-jump[aria-current="true"] ~ .v3-jump { transform: translateX(10px); }
 @media (hover: hover) and (pointer: fine) {
-  .v3-map-plane .v3-jump {
-    transform-origin: center bottom;
-    transition: transform 180ms cubic-bezier(.2,.75,.2,1), box-shadow 150ms ease;
-  }
-  .v3-map-plane:where(:has(.v3-jump:hover)) .v3-jump { transform: translateX(-30px); }
-  .v3-map-plane .v3-jump:hover { transform: scale(2); opacity: 1; z-index: 2; }
-  .v3-map-plane .v3-jump:hover ~ .v3-jump { transform: translateX(30px); }
-  .v3-map-plane .v3-jump:has(+ .v3-jump:hover) { transform: translateX(-30px) scale(1.12); }
-  .v3-map-plane .v3-jump:hover + .v3-jump { transform: translateX(30px) scale(1.12); }
-  .v3-map-plane .v3-jump:focus-visible { transform: scale(2); }
+  .v3-map-plane:where(:has(.v3-jump:hover)) .v3-jump { transform: translateX(-10px); }
+  .v3-map-plane .v3-jump:hover { transform: scale(1.3); opacity: 1; z-index: 2; }
+  .v3-map-plane .v3-jump:hover ~ .v3-jump { transform: translateX(10px); }
+  .v3-map-plane .v3-jump:has(+ .v3-jump:hover) { transform: translateX(-10px) scale(1.04); }
+  .v3-map-plane .v3-jump:hover + .v3-jump { transform: translateX(10px) scale(1.04); }
+  .v3-map-plane .v3-jump:focus-visible { transform: scale(1.3); }
 }
 @media (prefers-reduced-motion: reduce) { .v3-map-plane .v3-jump { transition: none; } }
 

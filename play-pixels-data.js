@@ -602,70 +602,80 @@ export const projects = [
     "id": "traces-of-home",
     "title": "Traces of home",
     "alt": "Toronto street scene titled Traces of home",
-    "image": "assets/play-pixels/traces-of-home.png",
+    "image": "assets/play-pixels/traces-of-home/1.jpg",
+    "images": ["assets/play-pixels/traces-of-home/1.jpg", "assets/play-pixels/traces-of-home/2.jpg", "assets/play-pixels/traces-of-home/3.jpg", "assets/play-pixels/traces-of-home/4.jpg", "assets/play-pixels/traces-of-home/5.jpg", "assets/play-pixels/traces-of-home/6.jpg", "assets/play-pixels/traces-of-home/7.jpg", "assets/play-pixels/traces-of-home/8.jpg", "assets/play-pixels/traces-of-home/9.jpg"],
     "href": "play-v1.html#traces-of-home"
   },
   {
     "id": "future-time-giant-wheel",
     "title": "Future Time-Giant Wheel",
     "alt": "Nokia phone floating inside a circular light field",
-    "image": "assets/play-pixels/future-time-giant-wheel.png",
+    "image": "assets/play-pixels/future-time-giant-wheel/1.jpg",
+    "images": ["assets/play-pixels/future-time-giant-wheel/1.jpg", "assets/play-pixels/future-time-giant-wheel/2.jpg", "assets/play-pixels/future-time-giant-wheel/3.jpg", "assets/play-pixels/future-time-giant-wheel/4.jpg", "assets/play-pixels/future-time-giant-wheel/5.jpg", "assets/play-pixels/future-time-giant-wheel/6.jpg", "assets/play-pixels/future-time-giant-wheel/7.jpg", "assets/play-pixels/future-time-giant-wheel/8.jpg", "assets/play-pixels/future-time-giant-wheel/9.jpg"],
     "href": "play-v1.html#future-time-giant-wheel"
   },
   {
     "id": "troitsky-bridge",
     "title": "Troitsky Bridge",
     "alt": "Troitsky Bridge structural prototype against black fabric",
-    "image": "assets/play-pixels/troitsky-bridge.jpg",
+    "image": "assets/play-pixels/troitsky-bridge/1.jpg",
+    "images": ["assets/play-pixels/troitsky-bridge/1.jpg", "assets/play-pixels/troitsky-bridge/3.jpg", "assets/play-pixels/troitsky-bridge/4.jpg", "assets/play-pixels/troitsky-bridge/6.jpg", "assets/play-pixels/troitsky-bridge/5.jpg", "assets/play-pixels/troitsky-bridge/2.jpg"],
     "href": "play-v1.html#troitsky-bridge"
   },
   {
     "id": "sketch-a-room",
     "title": "Sketch-a-room",
     "alt": "Participant arranging a shared digital room through hand gestures",
-    "image": "assets/play-pixels/sketch-a-room.jpg",
+    "image": "assets/play-pixels/sketch-a-room/3.jpg",
+    "images": ["assets/play-pixels/sketch-a-room/3.jpg", "assets/play-pixels/sketch-a-room/1.jpg", "assets/play-pixels/sketch-a-room/4.jpg", "assets/play-pixels/sketch-a-room/2.jpg", "assets/play-pixels/sketch-a-room/5.jpg", "assets/play-pixels/sketch-a-room/6.jpg", "assets/play-pixels/sketch-a-room/7.jpg", "assets/play-pixels/sketch-a-room/8.jpg", "assets/play-pixels/sketch-a-room/9.jpg", "assets/play-pixels/sketch-a-room/10.jpg", "assets/play-pixels/sketch-a-room/11.jpg", "assets/play-pixels/sketch-a-room/12.jpg", "assets/play-pixels/sketch-a-room/13.jpg", "assets/play-pixels/sketch-a-room/14.jpg"],
     "href": "play-v1.html#sketch-a-room"
   },
   {
     "id": "block",
     "title": "Block",
     "alt": "Block modular object system and development studies",
-    "image": "assets/play-pixels/block.png",
+    "image": "assets/play-pixels/block/8.jpg",
+    "images": ["assets/play-pixels/block/8.jpg", "assets/play-pixels/block/4.jpg", "assets/play-pixels/block/6.jpg", "assets/play-pixels/block/2.jpg", "assets/play-pixels/block/7.jpg", "assets/play-pixels/block/5.jpg", "assets/play-pixels/block/9.jpg", "assets/play-pixels/block/1.jpg", "assets/play-pixels/block/3.jpg"],
     "href": "play-v1.html#block"
   },
   {
     "id": "battery-park",
     "title": "Battery Park",
     "alt": "Battery Park landscape plan and project introduction",
-    "image": "assets/play-pixels/battery-park.jpg",
+    "image": "assets/play-pixels/battery-park/2.jpg",
+    "images": ["assets/play-pixels/battery-park/2.jpg", "assets/play-pixels/battery-park/4.jpg", "assets/play-pixels/battery-park/6.jpg", "assets/play-pixels/battery-park/5.jpg", "assets/play-pixels/battery-park/1.jpg", "assets/play-pixels/battery-park/3.jpg"],
     "href": "play-v1.html#battery-park"
   },
   {
     "id": "athletic-centre",
     "title": "Athletic Centre",
     "alt": "Athletic Centre architectural model and project introduction",
-    "image": "assets/play-pixels/athletic-centre.jpg",
+    "image": "assets/play-pixels/athletic-centre/1.jpg",
+    "images": ["assets/play-pixels/athletic-centre/1.jpg", "assets/play-pixels/athletic-centre/5.jpg", "assets/play-pixels/athletic-centre/2.jpg", "assets/play-pixels/athletic-centre/4.jpg", "assets/play-pixels/athletic-centre/3.jpg", "assets/play-pixels/athletic-centre/6.jpg"],
     "href": "play-v1.html#athletic-centre"
   },
   {
     "id": "schrodingers",
     "title": "Schrödinger’s",
     "alt": "Schrödinger’s architectural model and spatial study",
-    "image": "assets/play-pixels/schrodingers.jpg",
+    "image": "assets/play-pixels/schrodingers/1.jpg",
+    "images": ["assets/play-pixels/schrodingers/1.jpg", "assets/play-pixels/schrodingers/2.jpg", "assets/play-pixels/schrodingers/4.jpg", "assets/play-pixels/schrodingers/3.jpg", "assets/play-pixels/schrodingers/5.jpg", "assets/play-pixels/schrodingers/6.jpg"],
     "href": "play-v1.html#schrodingers"
   },
   {
     "id": "dexamenoi-square",
     "title": "Dexamenoi Square",
     "alt": "Hand-drawn studies for Dexamenoi Square in Athens",
-    "image": "assets/play-pixels/dexamenoi-square.jpg",
+    "image": "assets/play-pixels/dexamenoi-square/1.jpg",
+    "images": ["assets/play-pixels/dexamenoi-square/1.jpg", "assets/play-pixels/dexamenoi-square/4.jpg", "assets/play-pixels/dexamenoi-square/3.jpg", "assets/play-pixels/dexamenoi-square/2.jpg", "assets/play-pixels/dexamenoi-square/5.jpg", "assets/play-pixels/dexamenoi-square/6.jpg"],
     "href": "play-v1.html#dexamenoi-square"
   },
   {
     "id": "interactive-study",
     "title": "Interactive Study",
     "alt": "Line drawings of projects in the original interactive portfolio study",
-    "image": "/assets/interactive-study-thumbnail.png",
+    "image": "assets/play-pixels/interactive-study/2.jpg",
+    "images": ["assets/play-pixels/interactive-study/2.jpg", "assets/play-pixels/interactive-study/1.jpg", "assets/play-pixels/interactive-study/3.jpg", "assets/play-pixels/interactive-study/5.jpg", "assets/play-pixels/interactive-study/4.jpg", "assets/play-pixels/interactive-study/6.jpg", "assets/play-pixels/interactive-study/8.jpg", "assets/play-pixels/interactive-study/7.jpg"],
     "href": "play-v1.html#interactive-study"
   }
 ];

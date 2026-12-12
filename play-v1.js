@@ -1,44 +1,44 @@
 const published = 'https://vickytongyan.com';
 const asset = path => `${published}${path}`;
-const spread = number => asset(`/architecture/spread-${String(number).padStart(2, '0')}.jpg`);
+const spread = number => `media/architecture/spread-${String(number).padStart(2, '0')}.jpg`;
 const projects = [
   {
     id: 'traces-of-home', title: 'Traces of home',
-    thumbnail: asset('/playground/traces-of-home-thumbnail.png'),
+    thumbnail: 'media/playground/traces-of-home-thumbnail.jpg',
     alt: 'Toronto street scene titled Traces of home',
-    media: asset('/playground/traces-of-home-final-3.mp4'), type: 'video',
+    media: 'media/playground/traces-of-home-final-3.mp4', type: 'video',
     description: 'A moving-image study of Toronto’s Chinatown that traces how memory, migration, and belonging accumulate within the everyday city.',
     date: '2025', author: 'Vicky Yan', material: 'Digital video, urban footage, typography'
   },
   {
     id: 'future-time-giant-wheel', title: 'Future Time-Giant Wheel',
-    thumbnail: asset('/playground/future-time-giant-wheel-thumbnail.png'),
+    thumbnail: 'media/playground/future-time-giant-wheel-thumbnail.jpg',
     alt: 'Nokia phone floating inside a circular light field',
-    media: asset('/playground/future-time-giant-wheel-vicky-yan.mp4'), type: 'video',
+    media: 'media/playground/future-time-giant-wheel-vicky-yan.mp4', type: 'video',
     description: 'A speculative moving-image collage that loops obsolete technology and future-facing imagination through the rhythm of a giant wheel.',
     date: '2024', author: 'Vicky Yan', material: 'Digital video, found imagery, animation'
   },
   {
     id: 'troitsky-bridge', title: 'Troitsky Bridge',
-    thumbnail: asset('/playground/troitsky-bridge-thumbnail.jpg'),
+    thumbnail: 'media/playground/troitsky-bridge-thumbnail.jpg',
     alt: 'Troitsky Bridge structural prototype against black fabric',
-    media: asset('/playground/troitsky-bridge-thumbnail.jpg'), type: 'image',
+    media: 'media/playground/troitsky-bridge-thumbnail.jpg', type: 'image',
     description: 'A material study of structural efficiency, using interlocking triangular frames and hand-bound joints to distribute force through a compact bridge form.',
     date: '2025', author: 'Vicky Yan', material: 'Wood, thread, and physical model-making'
   },
   {
     id: 'sketch-a-room', title: 'Sketch-a-room',
-    thumbnail: asset('/projects/sketch-a-room/opening.jpg'),
+    thumbnail: 'media/projects/sketch-a-room/opening.jpg',
     alt: 'Participant arranging a shared digital room through hand gestures',
-    media: 'https://github.com/vickyyan-rgb/vickyyan-rgb.github.io/releases/download/media-v1/sketch-a-home.mp4', type: 'video',
+    media: 'media/releases/sketch-a-home.mp4', type: 'video',
     description: 'A communal spatial interface lets participants arrange a shared three-dimensional room through hand gestures and tangible blocks. AI translates the collective composition into an imagined interior, connecting immediate physical interaction with a shared digital environment.',
     date: '2025', author: 'Vicky Yan', material: 'Hand tracking, projection, tangible blocks, AI-generated imagery',
     fullProject: '/project-sketch-a-home.html'
   },
   {
     id: 'block', title: 'Block',
-    thumbnail: asset('/projects/block-process.png'), alt: 'Block modular object system and development studies',
-    media: asset('/projects/block-process.png'), type: 'image',
+    thumbnail: 'media/projects/block-process.jpg', alt: 'Block modular object system and development studies',
+    media: 'media/projects/block-process.jpg', type: 'image',
     description: 'A family of person-like modular blocks uses square joints, circular bindings, and asymmetrical legs to support both Cartesian stacking and freer angled connections—turning each individual unit into a growing physical community.',
     date: '2025', author: 'Vicky Yan', material: 'Modular physical prototypes and digital modeling',
     fullProject: '/project-block.html'
@@ -74,7 +74,7 @@ const projects = [
   {
     id: 'interactive-study', title: 'Interactive Study',
     thumbnail: '/assets/interactive-study-thumbnail.png', alt: 'Line drawings of projects in the original interactive portfolio study',
-    media: `${published}/base-photo?instant=1`, type: 'interactive',
+    media: 'media/base-photo.jpg', type: 'image',
     description: 'An interactive portfolio study in which pointer movement reveals photographs beneath a field of line drawings, inviting visitors to explore the projects through movement.',
     date: '2026', author: 'Vicky Yan', material: 'Interactive web canvas, line drawings, photography',
     fullProject: `${published}/base-photo?instant=1`

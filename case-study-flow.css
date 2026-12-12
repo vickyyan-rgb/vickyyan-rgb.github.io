@@ -92,3 +92,23 @@ body .case-study-loop:focus-visible > span { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
   .case-video-player :is(.video-controls, .video-center-toggle) { transition: none; }
 }
+
+/* At-a-glance summary and key decisions, shared by the installation case studies. */
+.cs-glance{width:min(1000px,88%);margin:10px auto 90px;grid-column:1/-1;color:inherit}
+.cs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px 32px;margin:0 0 44px;padding:26px 0;border-block:1px solid #8885}
+.cs-facts div{min-width:0}
+.cs-facts dt,.cs-tldr span,.cs-decisions .cs-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.55;margin:0 0 8px}
+.cs-facts dd{margin:0;font-size:14px;line-height:1.6;opacity:.85}
+.cs-tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.cs-tldr p{margin:0;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+.cs-decisions{grid-column:1/-1}
+.cs-decisions ol{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0;counter-reset:cs}
+.cs-decisions li{counter-increment:cs;display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;padding:30px 0;border-top:1px solid #8885}
+.cs-decisions li::before{content:counter(cs,decimal-leading-zero);font-size:12px;letter-spacing:.08em;opacity:.5;padding-top:8px}
+.cs-decisions li h3{margin:0 0 14px!important;font-size:22px}
+.cs-decisions li p{margin:0 0 10px;font-size:16px;line-height:1.7}
+.cs-decisions li p:last-child{margin-bottom:0}
+.cs-decisions li > div{min-width:0}
+.cs-reflect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:10px}
+.cs-reflect-grid h3{margin-top:24px!important}
+@media(max-width:800px){.cs-tldr,.cs-reflect-grid{grid-template-columns:1fr;gap:26px}.cs-decisions li{grid-template-columns:1fr}.cs-decisions li::before{padding:0 0 8px}}

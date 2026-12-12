@@ -1,4 +1,6 @@
 (() => {
+// Large transparent artwork is served as compressed WebP.
+const webpAssets = new Set(['imgImage35', 'imgImage37', 'imgImage38']);
   const viewport = document.querySelector('.v3-gallery .v3-viewport');
   if (!viewport) return;
   const canvas = viewport.querySelector('.v3-canvas');
@@ -37,7 +39,7 @@
     copy.dataset.figmaNode = id;
     if (asset) {
       const image = copy.tagName === 'IMG' ? copy : copy.querySelector('img');
-      image.src = `${imageRoot}${asset}.png`;
+      image.src = `${imageRoot}${asset}.${webpAssets.has(asset) ? 'webp' : 'png'}`;
     }
     if (copy.tagName === 'A') {
       copy.removeAttribute('href');
@@ -86,7 +88,7 @@
     node.dataset.figmaNode = slot.id;
     setBox(node, slot);
     const image = slot.crop ? document.createElement('img') : node;
-    image.src = slot.src || `${imageRoot}${slot.asset}.png`;
+    image.src = slot.src || `${imageRoot}${slot.asset}.${webpAssets.has(slot.asset) ? 'webp' : 'png'}`;
     image.alt = '';
     image.draggable = false;
     if (slot.crop) {

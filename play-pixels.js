@@ -23,13 +23,20 @@ caption.append(title);
 preview.append(image, caption);
 document.body.append(preview);
 
-// Ten shared image resources serve all 84 squares, so moving between them is immediate.
-const cachedImages = projects.map(project => {
-  const resource = new Image();
-  resource.src = project.image;
-  resource.decode().catch(() => {});
-  return resource;
-});
+// Each project has several square previews; repeated squares cycle through them.
+const previewSources = project => project.images?.length ? project.images : [project.image];
+const occurrences = new Map();
+const cachedImages = [];
+function preloadPreviews() {
+  for (const src of new Set(projects.flatMap(previewSources))) {
+    const resource = new Image();
+    resource.decoding = 'async';
+    resource.src = src;
+    cachedImages.push(resource);
+  }
+}
+if (document.readyState === 'complete') setTimeout(preloadPreviews, 200);
+else window.addEventListener('load', () => setTimeout(preloadPreviews, 200), { once: true });
 
 let active = null;
 let motion = null;
@@ -104,7 +111,7 @@ function showPreview(link) {
   const startX = centerX - startSize / 2;
   const startY = centerY - startSize / 2;
   queueField(centerX, centerY);
-  image.src = project.image;
+  image.src = link.dataset.preview || project.image;
   title.textContent = project.title;
   preview.style.setProperty('--preview-size', `${size}px`);
   preview.style.transform = `translate3d(${x}px, ${y}px, 0)`;
@@ -128,6 +135,10 @@ for (const pixel of pixelLayout.pixels) {
   link.draggable = false;
   link.href = project.href;
   link.dataset.project = project.id;
+  const sources = previewSources(project);
+  const seen = occurrences.get(project.id) || 0;
+  occurrences.set(project.id, seen + 1);
+  link.dataset.preview = sources[seen % sources.length];
   link.dataset.category = category;
   link.dataset.row = pixel.row;
   link.dataset.column = pixel.col;
