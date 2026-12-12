@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vicky Yan — Design between physical and digital</title>
+  <meta name="description" content="Vicky Yan — human-centered products between physical and digital, using emerging technologies.">
+  <link rel="preload" as="image" href="pattern.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="scrolling-v3.css">
+  <script src="name-scroll.js" defer></script>
+  <script src="design-projects.js" defer></script>
+  <script src="scrolling-v3.js" defer></script>
+  <script src="design-reveal.js" defer></script>
+  <link rel="stylesheet" href="site-navigation.css">
+</head>
+<body>
+  <button class="intro" type="button" aria-label="Skip introduction">
+    <img class="intro-pattern" src="pattern.png" alt="" aria-hidden="true" fetchpriority="high">
+  </button>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Vicky Yan, home"><span>VICKY</span><span>YAN</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#design">DESIGN</a>
+      <a href="resume.pdf" target="_blank" rel="noopener">RESUME</a>
+      <a href="play-v2.html">PLAY</a>
+      <a class="about-trigger" href="about.html">ABOUT</a>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="landing" aria-labelledby="landing-name">
+      <div class="landing-surface">
+        <div class="hero">
+          <h1 id="landing-name"><span>VICKY</span><span>YAN</span></h1>
+          <p>Design between physical and digital,<br>Create human-centered products with emerging technologies.</p>
+        </div>
+      </div>
+    </section>
+    <section class="v3-gallery" id="design" aria-label="Design projects">
+      <div class="v3-stage">
+        <div id="design-viewport" class="v3-viewport" tabindex="0" aria-label="Design projects. Scroll horizontally between projects. Stop scrolling to center the nearest rectangle. Scroll up quickly to return through the first project to home. Use the small rectangles below to jump to a project.">
+          <div class="v3-track"><div class="v3-canvas" data-figma-node="90:493"></div></div>
+        </div>
+        <nav class="v3-map" aria-label="Jump to a project"><div class="v3-map-plane"></div></nav>
+      </div>
+    </section>
+  </main>
+  <script>
+    const landing = document.querySelector('.landing');
+    const header = document.querySelector('.site-header');
+    const revealSurfaces = [landing, header];
+    const revealScale = () => 1;
+    const setRevealRadius = () => revealSurfaces.forEach(surface => surface.style.setProperty('--reveal-size', `${revealRadius}px`));
+    const hideReveal = () => revealSurfaces.forEach(surface => {
+      surface.style.removeProperty('--reveal-size');
+      surface.classList.remove('is-revealing');
+    });
+    let previousPointer = null;
+    let revealFrame = 0;
+    let frameTime = 0;
+    let pointerSpeed = 0;
+    let maxRadius = 210;
+    let revealRadius = 0;
+    const radiusForSpeed = () => Math.min(maxRadius, Math.min(55, pointerSpeed * 180) + pointerSpeed * 45);
+    const animateReveal = now => {
+      const elapsed = now - frameTime || 16;
+      frameTime = now;
+      const targetRadius = radiusForSpeed();
+      revealRadius += (targetRadius - revealRadius) * (1 - Math.exp(-elapsed / 65));
+      pointerSpeed *= Math.exp(-elapsed / 110);
+      setRevealRadius();
+      if (pointerSpeed > .005 || revealRadius > .5) {
+        revealFrame = requestAnimationFrame(animateReveal);
+      } else {
+        hideReveal();
+        revealRadius = 0;
+        revealFrame = 0;
+      }
+    };
+    const clearReveal = () => {
+      hideReveal();
+      cancelAnimationFrame(revealFrame);
+      revealFrame = 0;
+      previousPointer = null;
+      pointerSpeed = 0;
+      revealRadius = 0;
+    };
+    document.addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch') return;
+      if (document.body.classList.contains('intro-active') || !event.target.closest('.landing, .site-header')) {
+        clearReveal();
+        return;
+      }
+      const now = performance.now();
+      maxRadius = parseFloat(getComputedStyle(landing).getPropertyValue('--reveal-max'));
+      if (previousPointer) {
+        const elapsed = Math.max(8, now - previousPointer.time);
+        const speed = Math.hypot(event.clientX - previousPointer.x, event.clientY - previousPointer.y) / elapsed;
+        pointerSpeed = pointerSpeed * .35 + Math.min(speed, 5) * .65;
+        revealRadius += (radiusForSpeed() - revealRadius) * .35;
+        setRevealRadius();
+      }
+      previousPointer = { x: event.clientX, y: event.clientY, time: now };
+      revealSurfaces.forEach(surface => {
+        const bounds = surface.getBoundingClientRect();
+        const scale = revealScale(surface);
+        surface.style.setProperty('--pointer-x', `${(event.clientX - bounds.left) / scale}px`);
+        surface.style.setProperty('--pointer-y', `${(event.clientY - bounds.top) / scale}px`);
+        surface.classList.add('is-revealing');
+      });
+      if (!revealFrame) {
+        frameTime = now;
+        revealFrame = requestAnimationFrame(animateReveal);
+      }
+    });
+    document.documentElement.addEventListener('pointerleave', clearReveal);
+    document.addEventListener('pointercancel', clearReveal);
+    window.addEventListener('blur', clearReveal);
+    window.addEventListener('scroll', clearReveal, { passive: true });
+    window.addEventListener('resize', clearReveal);
+    const intro = document.querySelector('.intro');
+    const content = document.querySelectorAll('.site-header, main');
+    const skipIntro = new URLSearchParams(location.search).get('instant') === '1';
+    let pixelAnimations = [];
+    const revealIntroPixels = () => {
+      const width = intro.clientWidth;
+      const height = intro.clientHeight;
+      const size = Math.max(44, Math.min(96, Math.round(Math.min(width, height) / 13)));
+      const columns = Math.ceil(width / size / 2) * 2 + 1;
+      const rows = Math.ceil(height / size / 2) * 2 + 1;
+      const centerColumn = (columns - 1) / 2;
+      const centerRow = (rows - 1) / 2;
+      const occupied = new Set();
+      const tiles = [];
+      // A repeatable mix of single and double blocks makes a ragged, growing boundary.
+      let seed = 27;
+      const random = () => {
+        seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+        return seed / 4294967296;
+      };
+      for (let row = 0; row < rows; row++) {
+        for (let column = 0; column < columns; column++) {
+          if (occupied.has(`${column},${row}`)) continue;
+          const containsCenter = column <= centerColumn && column + 1 >= centerColumn && row <= centerRow && row + 1 >= centerRow;
+          const canDouble = column + 1 < columns && row + 1 < rows && !containsCenter &&
+            !occupied.has(`${column + 1},${row}`) && !occupied.has(`${column},${row + 1}`) && !occupied.has(`${column + 1},${row + 1}`);
+          const span = canDouble && random() > .55 ? 2 : 1;
+          for (let y = row; y < row + span; y++) {
+            for (let x = column; x < column + span; x++) occupied.add(`${x},${y}`);
+          }
+          const x = (width - columns * size) / 2 + column * size;
+          const y = (height - rows * size) / 2 + row * size;
+          const edge = size * span;
+          const centered = column === centerColumn && row === centerRow;
+          const distance = Math.max(Math.abs(x + edge / 2 - width / 2), Math.abs(y + edge / 2 - height / 2));
+          const order = centered ? 0 : Math.max(size * .25, distance + (random() - .5) * size * 2.6);
+          tiles.push({ x, y, edge, order, duration: 180 + random() * 60 });
+        }
+      }
+      const svgNamespace = 'http://www.w3.org/2000/svg';
+      const svg = document.createElementNS(svgNamespace, 'svg');
+      svg.classList.add('intro-clip');
+      svg.setAttribute('aria-hidden', 'true');
+      const clip = document.createElementNS(svgNamespace, 'clipPath');
+      clip.id = 'intro-pixel-clip';
+      clip.setAttribute('clipPathUnits', 'objectBoundingBox');
+      svg.append(clip);
+      intro.append(svg);
+      const furthest = Math.max(...tiles.map(tile => tile.order));
+      pixelAnimations = tiles.map(tile => {
+        const rect = document.createElementNS(svgNamespace, 'rect');
+        rect.setAttribute('x', tile.x / width);
+        rect.setAttribute('y', tile.y / height);
+        rect.setAttribute('width', (tile.edge + .3) / width);
+        rect.setAttribute('height', (tile.edge + .3) / height);
+        rect.style.transformBox = 'fill-box';
+        rect.style.transformOrigin = 'center';
+        clip.append(rect);
+        return rect.animate([{ transform: 'scale(0)' }, { transform: 'scale(1)' }], {
+          duration: tile.duration,
+          delay: 100 + tile.order / furthest * (1400 - tile.duration),
+          easing: 'cubic-bezier(.22, .61, .36, 1)',
+          fill: 'both'
+        });
+      });
+      intro.querySelector('img').style.clipPath = 'url(#intro-pixel-clip)';
+      intro.classList.add('is-ready');
+      Promise.all(pixelAnimations.map(animation => animation.finished)).then(() => {
+        if (!intro.isConnected) return;
+        // Every block is filled before the existing aligned crossfade begins.
+        beginLanding();
+        intro.classList.add('is-handoff');
+      }).catch(() => {}); // Skipping the introduction cancels the remaining blocks.
+    };
+    let landingStarted = false;
+    const beginLanding = () => {
+      if (!landingStarted && !skipIntro && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        landingStarted = true;
+        document.body.classList.add('landing-enter', 'landing-pattern');
+        document.querySelector('.hero').addEventListener('animationend', () => {
+          document.body.classList.remove('landing-enter');
+        }, { once: true });
+        const surface = document.querySelector('.landing-surface');
+        const finishPattern = event => {
+          if (event.animationName !== 'landing-pattern-cover') return;
+          document.body.classList.remove('landing-pattern', 'landing-pattern-fading');
+          surface.removeEventListener('animationend', finishPattern);
+        };
+        surface.addEventListener('animationend', finishPattern);
+        // The half-second hold begins with the landing entrance, not after the crossfade.
+        setTimeout(() => document.body.classList.add('landing-pattern-fading'), 500);
+      }
+    };
+    const finishIntro = () => {
+      if (!intro.isConnected) return;
+      const hadFocus = document.activeElement === intro;
+      beginLanding();
+      intro.remove();
+      pixelAnimations.forEach(animation => animation.cancel());
+      pixelAnimations = [];
+      document.body.classList.remove('intro-active');
+      content.forEach(element => { element.inert = false; });
+      if (hadFocus) document.querySelector('.wordmark').focus({ preventScroll: true });
+    };
+    if (skipIntro || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      finishIntro();
+    } else {
+      document.body.classList.add('intro-active');
+      content.forEach(element => { element.inert = true; });
+      intro.addEventListener('click', finishIntro, { once: true });
+      intro.addEventListener('animationend', event => {
+        if (event.target === intro && event.animationName === 'intro-handoff') finishIntro();
+      });
+      intro.querySelector('img').decode().catch(() => {}).then(() => {
+        if (intro.isConnected) revealIntroPixels();
+      });
+    }
+  </script>
+</body>
+</html>

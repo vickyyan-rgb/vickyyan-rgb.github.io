@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HyperSquare — Vicky Yan</title>
+  <meta name="description" content="Designing a clearer handoff between experienced COBOL engineers and the people who inherit their systems. A HyperSquare product design case study by Vicky Yan.">
+  <link rel="stylesheet" href="site-navigation.css"><link rel="stylesheet" href="hypersquare-case-study.css"><link rel="stylesheet" href="case-study-flow.css">
+  <script src="design-projects.js" defer></script><script src="project-navigation.js" defer></script><script src="case-study-flow.js" defer></script><script src="hypersquare-case-study.js" defer></script>
+</head>
+<body class="hypersquare-case">
+  <header class="site-header"><a class="wordmark" href="/?instant=1" aria-label="Vicky Yan, home"><span>VICKY</span><span>YAN</span></a><nav aria-label="Main navigation"><a href="/?instant=1#design" aria-current="page">DESIGN</a><a href="resume.pdf" target="_blank" rel="noopener">RESUME</a><a href="play-v2.html">PLAY</a><a href="about.html">ABOUT</a></nav></header>
+  <main class="project-page-main"><article id="hypersquare">
+    <header class="hs-opening" id="overview">
+      <p class="hs-eyebrow">HyperSquare / Product design / 2026</p>
+      <h1>Keep the knowledge.<br>Carry it forward.</h1>
+      <p class="hs-dek">Designing a clearer handoff between experienced COBOL engineers and the people who inherit their systems.</p>
+      <div class="hs-byline"><span>Vicky Yan · UC Berkeley</span><a href="https://vickyyan-rgb.github.io/Hypersquare/" target="_blank" rel="noopener">Explore the prototype <span aria-hidden="true">↗</span></a></div>
+    </header>
+
+    <div class="hs-hero" aria-label="HyperSquare connects expert experience with shared knowledge">
+      <div class="hs-hero-top"><span class="hs-brand"><i aria-hidden="true"></i>HyperSquare</span><span>From experience to understanding</span></div>
+      <div class="hs-hero-grid">
+        <div class="hs-experience"><span class="hs-micro">01 / Expert experience</span><p>“The code tells you what.<br>The expert tells you <em>why.</em>”</p><span class="hs-micro">Explain · Question · Clarify</span></div>
+        <div class="hs-knowledge"><div class="hs-code"><span>CBTRN02C / NIGHTLY POSTING</span><code><b>IF</b> RETURN-CODE = <mark>4</mark><br>&nbsp; <b>PERFORM</b> CHECK-REJECTS<br><b>END-IF</b></code><small>Illustrative code fragment</small></div><div class="hs-knowledge-note"><span class="hs-micro">02 / Expert-reviewed knowledge</span><h2>Preserve the context.<br>Not just the syntax.</h2><p>Original explanation → review → shared understanding</p></div></div>
+      </div>
+      <div class="hs-hero-bottom"><span>A concept for a more thoughtful knowledge transfer.</span><span>Human expertise. Human confirmation.</span></div>
+    </div>
+
+    <div class="hs-reading hs-intro hs-reveal">
+      <p class="hs-lead">A system can outlive the people who understand it.</p>
+      <p>The hardest knowledge to hand over is often missing from the documentation: why a workaround exists, which exception matters, or what happened the last time something broke. HyperSquare explores how to make that experience useful to the next engineer.</p>
+      <dl class="hs-meta"><div><dt>Timeline</dt><dd>October–November 2026</dd></div><div><dt>Team</dt><dd>Vicky Yan, Jiayu Chen, Ge Huang</dd></div><div><dt>Focus</dt><dd>Research, interaction design,<br>prototyping &amp; iteration</dd></div><div><dt>Outcome</dt><dd>Clickable web prototype</dd></div></dl>
+      <p class="hs-role"><strong>My contribution</strong> — I led the community-facing experience: early sketches, the offer concept, registration, leaderboard layout, and overall interface direction. I later refined navigation, the coding demo, and the single-screen overview. Jiayu developed the expert and engineer workspaces; Ge developed the interview and review flows.</p>
+    </div>
+    <nav class="chapter-nav" aria-label="Case study chapters"><a href="#overview">OVERVIEW</a><a href="#challenge">01 / CHALLENGE</a><a href="#research">02 / RESEARCH</a><a href="#iteration">03 / ITERATION</a><a href="#experience">04 / EXPERIENCE</a><a href="#reflection">REFLECTION</a></nav>
+
+    <section class="hs-chapter" id="challenge">
+      <div class="hs-reading hs-reveal"><p class="hs-eyebrow">01 / The challenge</p><h2>The reasoning behind the code.</h2><p>Our early exploration considered synthetic personas and digital twins. We narrowed that ambition to a more concrete exchange: an expert explains a real situation, checks how it has been interpreted, and leaves something another engineer can use.</p><p>This changed the design question from “How do we capture a person’s knowledge?” to “How do we make one piece of experience understandable and trustworthy?”</p></div>
+      <div class="hs-statement hs-reveal"><span class="hs-eyebrow">Design question</span><p>How might we help experts share what they know—<em>without losing what they mean?</em></p></div>
+      <div class="hs-reading hs-reveal"><h3>A handoff, not just an archive.</h3><p>A recording can preserve someone’s words. Documentation can describe a process. The opportunity was to connect an explanation to its system context, make interpretation reviewable, and help a future engineer recognize when that knowledge applies.</p></div>
+      <figure class="hs-figure hs-reveal"><img src="assets/hypersquare/research-2.png" alt="Early empathy maps exploring the novice engineer and experienced expert perspectives" width="1920" height="1080" loading="lazy"><figcaption>Early empathy maps · Two perspectives on the same handoff.</figcaption></figure>
+    </section>
+
+    <section class="hs-chapter" id="research">
+      <div class="hs-reading hs-reveal"><p class="hs-eyebrow">02 / Listening &amp; learning</p><h2>Clarity came before motivation.</h2><p>Across six team usability sessions, participants questioned the purpose of the platform, the role of rewards, and how to check an AI-generated draft. My two guided interviews also explored onboarding through documentation and starter tasks, and the difficulty of inheriting an unfinished project.</p><p class="hs-note">These were exploratory sessions with technical participants, not a validation study with retiring COBOL experts. The findings shaped the interface; they do not establish product effectiveness.</p></div>
+      <div class="hs-insights">
+        <div class="hs-insight hs-reveal"><span class="hs-micro">01 / Make the purpose visible</span><blockquote>“The leaderboard shouldn’t be the landing page.”</blockquote><p>Recognition competed with the main task. Lead with who the platform helps, what an expert will contribute, and how long it takes.</p><span class="hs-attribution">Participant in my first usability session</span></div>
+        <div class="hs-insight hs-reveal"><span class="hs-micro">02 / Keep interpretation accountable</span><blockquote>“It must not fill in an answer for me.”</blockquote><p>Polished output was not enough. Show the original answer beside the organized draft, and leave uncertainty visible until the expert can resolve it.</p><span class="hs-attribution">Participant in a teammate’s usability session</span></div>
+        <div class="hs-insight hs-reveal"><span class="hs-micro">03 / Make the knowledge usable</span><blockquote>Context is part of the answer.</blockquote><p>Participants asked for code versions, system history, and practical next steps. A useful handoff needs to say where an explanation applies—not simply store more text.</p><span class="hs-attribution">Synthesis across the team’s sessions</span></div>
+      </div>
+      <figure class="hs-figure hs-reveal"><img src="assets/hypersquare/research-3.png" alt="Early concept sketches beside a handwritten expert user journey map" width="1920" height="1080" loading="lazy"><figcaption>Early concept sketches and journey mapping · Turning a broad idea into a sequence of actions.</figcaption></figure>
+    </section>
+
+    <section class="hs-chapter" id="iteration">
+      <div class="hs-reading hs-reveal"><p class="hs-eyebrow">03 / From feedback to decisions</p><h2>Give the work more room.</h2><p>My initial community concept brought together offers, registration, a prominent leaderboard, weekly activity, quizzes, and COBOL Now. Testing showed that these entry points needed a clearer hierarchy. The next iteration made the contribution itself the starting point.</p></div>
+      <div class="hs-decisions hs-reveal">
+        <div class="hs-decision-head"><span>What we heard</span><span>What changed</span></div>
+        <div><h3>“What is this platform for?”</h3><p>Introduce the purpose and expected effort early. Explain the expert-to-engineer exchange before optional community features.</p></div>
+        <div><h3>“How do I check the draft?”</h3><p>Place the original explanation beside the AI-organized version. Separate reviewing from publishing, with explicit confirmation.</p></div>
+        <div><h3>The assistant dominated the screen.</h3><p>Reduce the visual footprint of Ada, the AI interviewer, and prioritize the interview, code, and answers. Make the workspace easier to scan in one desktop view.</p></div>
+        <div><h3>A demonstration needs a clear cause and effect.</h3><p>Require Enter before the coding demo produces its output. Keep the action and its response understandable.</p></div>
+      </div>
+      <div class="hs-reading hs-reveal"><h3>A quieter visual system.</h3><p>We moved toward square forms, a monochrome interface, and color reserved for code. The goal was to make a dense technical task feel organized. Rewards and community activity remained optional ways in, rather than competing with the primary workspace.</p></div>
+      <figure class="hs-figure hs-reveal"><img src="assets/hypersquare/research-1.png" alt="Expert knowledge capture user flow, including guided questions, follow-ups, review, correction, and sharing" width="1880" height="1080" loading="lazy"><figcaption>The capture flow · Review is a decision point, with a route back to correction.</figcaption></figure>
+    </section>
+
+    <section class="hs-chapter" id="experience">
+      <div class="hs-reading hs-reveal"><p class="hs-eyebrow">04 / The experience</p><h2>Explain. Review. Pass it on.</h2><p>The experience connects three moments: making contribution approachable, helping an expert articulate a specific situation, and turning an approved explanation into something another engineer can find and understand.</p></div>
+      <div class="hs-handoff hs-reveal" data-handoff>
+        <div class="hs-step-buttons" role="tablist" aria-label="Knowledge handoff stages"><button id="step-answer" type="button" role="tab" aria-selected="true" aria-controls="panel-answer" data-step="answer">01 <span>Explain</span></button><button id="step-review" type="button" role="tab" aria-selected="false" aria-controls="panel-review" tabindex="-1" data-step="review">02 <span>Review</span></button><button id="step-use" type="button" role="tab" aria-selected="false" aria-controls="panel-use" tabindex="-1" data-step="use">03 <span>Use</span></button></div>
+        <div class="hs-step-panel" id="panel-answer" role="tabpanel" aria-labelledby="step-answer" tabindex="0"><span class="hs-micro">Expert / Guided capture</span><h3>Start with a situation,<br>not a blank page.</h3><p>Focus the conversation on a system or workflow. Guided questions help surface the exceptions, reasoning, and history behind the code.</p><div class="hs-prompt"><span>Example from the prototype</span><p>What does return code 4 from the nightly posting job mean?</p></div></div>
+        <div class="hs-step-panel" id="panel-review" role="tabpanel" aria-labelledby="step-review" tabindex="0" hidden><span class="hs-micro">Expert / Review &amp; confirm</span><h3>The expert has<br>the final word.</h3><p>Compare the original explanation with the organized draft. Correct an interpretation, flag a gap, and confirm what can be shared.</p><div class="hs-review-pair"><div><span>Original explanation</span><p>What the expert actually said.</p></div><div><span>Organized draft</span><p>What the system understood.</p></div></div></div>
+        <div class="hs-step-panel" id="panel-use" role="tabpanel" aria-labelledby="step-use" tabindex="0" hidden><span class="hs-micro">Engineer / Find &amp; understand</span><h3>A useful answer<br>comes with context.</h3><p>Search or ask about a task, then inspect the explanation and its source. The aim is to support a maintenance decision, including knowing when to ask an expert.</p><div class="hs-prompt"><span>The design principle</span><p>Make the source inspectable. Keep unknowns visible.</p></div></div>
+        <p class="hs-demo-note">Case study walkthrough · An explanation of the proposed handoff.</p>
+      </div>
+      <div class="hs-reading hs-reveal"><h3>One clear place to begin.</h3><p>The expert workspace brings Interview with Ada, COBOL Now, and answering questions into a concise overview. The community entry introduces the program and optional incentives; the workspace makes the contribution itself easier to find.</p></div>
+      <figure class="hs-workspace hs-reveal"><div><img src="assets/wireframe-10/hypersquare-home.gif" alt="Animated walkthrough of the HyperSquare expert workspace prototype" width="372" height="229" loading="lazy"></div><figcaption>Expert workspace · Existing prototype recording.</figcaption></figure>
+      <div class="hs-prototype-link hs-reveal"><div><span class="hs-eyebrow">Explore the interaction</span><h3>Try the HyperSquare prototype.</h3><p>Move from the community introduction into the expert workspace.</p></div><a href="https://vickyyan-rgb.github.io/Hypersquare/" target="_blank" rel="noopener">Open prototype <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="hs-chapter" id="reflection">
+      <div class="hs-reading hs-reveal"><p class="hs-eyebrow">Reflection / What comes next</p><h2>Preservation only matters<br>if someone can use it.</h2><p class="hs-lead">The strongest design move was making interpretation visible.</p><p>I began by exploring how to attract experts into a community. The research shifted my attention toward what happens after they arrive: understanding the purpose, contributing something specific, and trusting what will be shared. The invitation and the review experience have to support the same promise.</p><h3>What we built.</h3><p>A clickable web prototype connecting the community, expert interview, review, and engineer knowledge flows. It uses sample characters and scripted responses; it does not run a live AI service, compile COBOL, record real interviews, or provide real rewards.</p><h3>What I would validate next.</h3><p>Test a complete handoff with an experienced COBOL engineer and an engineer new to that system. Have one explain and approve a real example, then ask the other to use it in a related task. Evaluate answer usefulness, time to find relevant context, corrections, and appropriate escalation—not just contribution volume.</p><p>Before a pilot, define consent, sharing boundaries, and how experts correct or withdraw knowledge. Compare compensation, recognition, and a sense of purpose without assuming that a leaderboard motivates everyone.</p></div>
+      <div class="hs-endnote hs-reading"><p>Designed by Vicky Yan, Jiayu Chen &amp; Ge Huang.<br>UC Berkeley · Fall 2026.</p><details><summary>Project documentation</summary><p>Based on the team’s case study, design brief, early flow and empathy maps, and six exploratory usability sessions.</p><a href="https://docs.google.com/document/d/1hzlDCmSn7sbB8tN2xAfmOOsUmUSiSswGUgXFkxzdfdE/edit" target="_blank" rel="noopener">Case study notes ↗</a><a href="https://docs.google.com/document/d/1WHvX-oX8kmIcqNudDObyhAeeg_jSec0not99p5e3rL0/edit" target="_blank" rel="noopener">Research &amp; process ↗</a></details></div>
+    </section>
+  </article></main>
+</body></html>

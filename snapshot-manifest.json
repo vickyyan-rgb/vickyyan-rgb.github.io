@@ -1,0 +1,883 @@
+{
+  "version": "v2",
+  "captured_date": "2026-12-11",
+  "deployment": "not deployed",
+  "files": [
+    {
+      "path": "about.html",
+      "bytes": 1989,
+      "sha256": "5eb41c605db395007a527500227559bfb9eb86a0d6a3ca3c50acc831f6d22b03"
+    },
+    {
+      "path": "assets/flip/bench-breadboard.jpg",
+      "bytes": 105673,
+      "sha256": "4303ecfb810b043489c4271a0898891203e4e2cf73e3d29f21497c88845b1afb"
+    },
+    {
+      "path": "assets/flip/bench-displays.jpg",
+      "bytes": 60893,
+      "sha256": "0988be57f24d1188b4610a877bee1dba7804f7c416f32ab61ce6581e5e75bbbc"
+    },
+    {
+      "path": "assets/flip/bench-integration.jpg",
+      "bytes": 129305,
+      "sha256": "e1e5b2398634d194c805fa4c938c4adf012b5c265f3cc2fd0db25b523c08e7bb"
+    },
+    {
+      "path": "assets/flip/exploded-assembly.png",
+      "bytes": 82549,
+      "sha256": "fc0401a9c6451f6db4a2432a803addc876dae49bc0b505a9f2a00126d4b9a9a6"
+    },
+    {
+      "path": "assets/flip/final-prototype.jpg",
+      "bytes": 140895,
+      "sha256": "1a6a302d4f2a9cdd053e08405ac627489f265e5c81a60023bd6de99cadc1a002"
+    },
+    {
+      "path": "assets/flip/flip-control-poster.jpg",
+      "bytes": 102700,
+      "sha256": "f6635c07d5cdc1f5c546b51729681222cc9ef227c260d1f071ab84f6118b898e"
+    },
+    {
+      "path": "assets/flip/flip-control.mp4",
+      "bytes": 772783,
+      "sha256": "f6b1385148205cc69120d67ecdbdec04903292076a6b46c586d03a7628eb6f82"
+    },
+    {
+      "path": "assets/flip/flip-demo-poster.jpg",
+      "bytes": 36485,
+      "sha256": "8a5ba566163d5b4b95bc342370508e4c97181ed528327836a9f7cedfa98ec15b"
+    },
+    {
+      "path": "assets/flip/flip-demo.mp4",
+      "bytes": 6069310,
+      "sha256": "f48e94783d263d6365eac303c4e89ebdae28bfa1dc9267878d2857e8faf2f7f4"
+    },
+    {
+      "path": "assets/flip/gallery-color.png",
+      "bytes": 49072,
+      "sha256": "26afc8fc9c8e479ca63f8c933ca4f64469ef31a85e6b17d7f0f8b5d2507d6243"
+    },
+    {
+      "path": "assets/flip/gallery-silhouette.png",
+      "bytes": 24185,
+      "sha256": "69977e6b7a0bd004f58c7b02d9f847f605b5c09edabfe4349e1daf169d92b764"
+    },
+    {
+      "path": "assets/flip/hero-cutout.png",
+      "bytes": 1046470,
+      "sha256": "96753ec1a6c5b6963119771826ba57963c64a2935d680ef0da02221459b52815"
+    },
+    {
+      "path": "assets/flip/process-motor.jpg",
+      "bytes": 52212,
+      "sha256": "f5eeb0d6a6f3ce7e2220841085eaa6b7e4bf1f62d9eeac04f6ec67faa19583d9"
+    },
+    {
+      "path": "assets/flip/process-open-holder.jpg",
+      "bytes": 64312,
+      "sha256": "7835370e659d517e3d912029fa9416ef1f75b198b12cc817dda4176f3f0aab6f"
+    },
+    {
+      "path": "assets/flip/process-seam.jpg",
+      "bytes": 37316,
+      "sha256": "1ddc2affa9778d343c5ddabcdb13792749d7cd98479f1417c47cb28bdde5ace7"
+    },
+    {
+      "path": "assets/fonts/inter-thin.woff2",
+      "bytes": 109548,
+      "sha256": "70ca998635d9fc627dede8108f04d0989e6e03346183f0ad0917723e790f6973"
+    },
+    {
+      "path": "assets/fonts/inter-variable.woff2",
+      "bytes": 352240,
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3"
+    },
+    {
+      "path": "assets/hypersquare/research-1.png",
+      "bytes": 126962,
+      "sha256": "7145212e742c1f09f03a8db36c20a27aed0daef22095a419569bce2e81c71d56"
+    },
+    {
+      "path": "assets/hypersquare/research-2.png",
+      "bytes": 1270850,
+      "sha256": "61f5f7b2db067a8dd0b739594418a7d3885c2a18f30bd59c8675a018c28b363b"
+    },
+    {
+      "path": "assets/hypersquare/research-3.png",
+      "bytes": 1162566,
+      "sha256": "57ca08f201defef3c957bffcbf28554f9bed9260c30e0d7f0d60c0bb60683c5e"
+    },
+    {
+      "path": "assets/hypersquare/research-4.png",
+      "bytes": 113094,
+      "sha256": "8b3b90895603a3716aa7504b44720495c159ed39fd66d4bb7f88241bd760f6c1"
+    },
+    {
+      "path": "assets/interactive-study-thumbnail.png",
+      "bytes": 795378,
+      "sha256": "7cf633696ccb36c2e2dbf204eced0293d7261cc208b10517fccc61466923ae74"
+    },
+    {
+      "path": "assets/nmdp/cluster-map.jpg",
+      "bytes": 314499,
+      "sha256": "405259ba442f1d63620d346ca7ff12007868b89fa62921e1e2865a03db99e490"
+    },
+    {
+      "path": "assets/nmdp/dot-vote.jpg",
+      "bytes": 612256,
+      "sha256": "a7f6300825b58bc98f857abd58ce01aad246b622f0ccf88f605a404807bb2cee"
+    },
+    {
+      "path": "assets/nmdp/Image_20260911025620.jpg",
+      "bytes": 346099,
+      "sha256": "4ee8ddd0e094e17f5bd565676f00511633def05d8259f96b8fcb9eb755ca505e"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913195154.jpg",
+      "bytes": 835896,
+      "sha256": "f55ffafa8eabd515444e67de74a5a600cdab44a1e64fb12a992d3a7ae357737a"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913195217.jpg",
+      "bytes": 403086,
+      "sha256": "f41b5aa951ac15ca90d560d7a4f4be3ef2458cb7ed2d910eff6f3020c634d937"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913195228.jpg",
+      "bytes": 495093,
+      "sha256": "845ee35d2bd8ec3c59a1418b9f8e8c6c6818270f03916a18454c5a7ad09d3e50"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913195245.jpg",
+      "bytes": 465395,
+      "sha256": "a76acb8f4b7eb4a0d216c2c905cb016aa5e739ea6a1a3f366737d57426d8e306"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913195304.jpg",
+      "bytes": 514656,
+      "sha256": "e80b0ca46231b195ddde0a5a87a11f3134be69916b063bc7fb1984f23d2fe13a"
+    },
+    {
+      "path": "assets/nmdp/Image_20260913200257.jpg",
+      "bytes": 646762,
+      "sha256": "8e81808adf9ea20fc6c6f3d570ed5b94878cf3906b6fd158bff0ac6ccac10c87"
+    },
+    {
+      "path": "assets/nmdp/Image_20260927215504.jpg",
+      "bytes": 508694,
+      "sha256": "3ac3a75f14b6be75a292a3bfffccfb3518c16d537a242eecb89467a946e2f8c6"
+    },
+    {
+      "path": "assets/nmdp/Invitation-Vicky-Yan.jpg",
+      "bytes": 141208,
+      "sha256": "bcd8f8a2a71665a23d945a2a5a61b60ccae4ee22ea7d54d5f0446b193f2c514e"
+    },
+    {
+      "path": "assets/nmdp/match-demo.mp4",
+      "bytes": 5229377,
+      "sha256": "cebe1ea77dd2c1c9b2fc394de653ae6dfb0a1e80d3703380e8b2aed39f0f0f7e"
+    },
+    {
+      "path": "assets/nmdp/Medium-Fidelity-Prototype.jpg",
+      "bytes": 438756,
+      "sha256": "129c0ff009336eece79c67bc750594603c052330d7a1978e2966d081fc9dbe65"
+    },
+    {
+      "path": "assets/nmdp/Medium-Fidelity-Sketch.jpg",
+      "bytes": 200322,
+      "sha256": "770e84ec947833853345a9421c3e7849fbdb05623746d7d44ac373e36a1a079d"
+    },
+    {
+      "path": "assets/nmdp/poster-NMDP-final.jpg",
+      "bytes": 439199,
+      "sha256": "4415492a66d4975e554d24fe514a4b44d6c98339aad8e9083101c86eeceb525d"
+    },
+    {
+      "path": "assets/nmdp/registration.mp4",
+      "bytes": 3030376,
+      "sha256": "4614556a3fbca5c60fb3e97d9204f1ca644a7c2996f43da2a6ceb000d8aa770c"
+    },
+    {
+      "path": "assets/nmdp/sketches.jpg",
+      "bytes": 209943,
+      "sha256": "e170d805fdfbd6dda2dd1e22768300b31a887b9b5fd2de106e193b41dca98f4a"
+    },
+    {
+      "path": "assets/nmdp/Storyboard-Template(1).jpg",
+      "bytes": 175065,
+      "sha256": "a79cf335d87c0a55304983a9d937664c10d22f88745c1da1e164a4a7a6623520"
+    },
+    {
+      "path": "assets/play-pixels/athletic-centre.jpg",
+      "bytes": 77174,
+      "sha256": "7f22d5c8736970ebc02ec59dee7a6620b732b3578343e960c3d1ae369ae10aad"
+    },
+    {
+      "path": "assets/play-pixels/battery-park.jpg",
+      "bytes": 206937,
+      "sha256": "a40c7cb8e98bd60cfc53a10e7c8e554baa4dc48cd4f70d233921146cbb4d47b8"
+    },
+    {
+      "path": "assets/play-pixels/block.png",
+      "bytes": 2622302,
+      "sha256": "21aa881bf638f5c08134067921af2b926338021b29ca2293cf0e32712747f4bf"
+    },
+    {
+      "path": "assets/play-pixels/dexamenoi-square.jpg",
+      "bytes": 154185,
+      "sha256": "5e2489210395c4471d0d2c1055805685f0d70e6c2836ea20018f77c01fd92ba6"
+    },
+    {
+      "path": "assets/play-pixels/future-time-giant-wheel.png",
+      "bytes": 504587,
+      "sha256": "1f376dbb6985a1851d618b05367c1773b0f874fc7677169dd29375a98da5e5ed"
+    },
+    {
+      "path": "assets/play-pixels/schrodingers.jpg",
+      "bytes": 99827,
+      "sha256": "c8c84661f8b5693d8b9a7d2050f404c1952654fb535255ac42e49a695cd81556"
+    },
+    {
+      "path": "assets/play-pixels/sketch-a-room.jpg",
+      "bytes": 5300712,
+      "sha256": "1e57b4bf1ef1522167e8351772a2782f2910156e222f93e3bb3ec09fa8ec4616"
+    },
+    {
+      "path": "assets/play-pixels/traces-of-home.png",
+      "bytes": 1176482,
+      "sha256": "0627292a2076847872c733aec5c10db0442b6a77394d635cde50cbe7586ddd76"
+    },
+    {
+      "path": "assets/play-pixels/troitsky-bridge.jpg",
+      "bytes": 2514861,
+      "sha256": "df1c3022a8fd99663766aed3d719895b2418ce284cf23c708f9766e683f11090"
+    },
+    {
+      "path": "assets/play-v2/grid.png",
+      "bytes": 1152149,
+      "sha256": "f5b7c5ae7346884a5199a7ea8609ab19f8ca8855448e419e766eec4a331705b0"
+    },
+    {
+      "path": "assets/play-v2/portrait.png",
+      "bytes": 48420,
+      "sha256": "861b296a704b938120c68f968d33f38f0286525259f1b71418f602b785e84b24"
+    },
+    {
+      "path": "assets/play-v2/vicky-yan-portrait.jpg",
+      "bytes": 74586,
+      "sha256": "b8cc48a29c4b9df8fe6890de705551cde42889d36dd9b71bd04899112edc07e3"
+    },
+    {
+      "path": "assets/previews/block-sketch-hover-poster.jpg",
+      "bytes": 43687,
+      "sha256": "47c9cad01da55868d22450c81b48dd6e041db83bb054878143490375a76c21bb"
+    },
+    {
+      "path": "assets/previews/block-sketch-hover.mp4",
+      "bytes": 3362315,
+      "sha256": "d744b5e9459ae46f027b1155fd115d9077b8fafce32022ac97a9c5b90ef49597"
+    },
+    {
+      "path": "assets/previews/block-sketch-motion-poster.jpg",
+      "bytes": 35454,
+      "sha256": "e8f1c1c865ffbcde3b96c821f9d31ad433dd101f6fa90f7a77e77fc4272858cf"
+    },
+    {
+      "path": "assets/previews/block-sketch-motion-preview.mp4",
+      "bytes": 430424,
+      "sha256": "36eaffa26b9f8277bbce4eb2957eb55117931c5325ca4f6d05a82073360b9fc8"
+    },
+    {
+      "path": "assets/previews/block-sketch-motion-v2-poster.jpg",
+      "bytes": 115904,
+      "sha256": "93cc485e2971d29f921411dcf8670359fe40f7ec9984617d444645238d05b308"
+    },
+    {
+      "path": "assets/previews/block-sketch-motion-v2.mp4",
+      "bytes": 535792,
+      "sha256": "f37c9f320af16c0675fbdfbb9c26ef7bdf784d304043fff0ca6c1fe355fda175"
+    },
+    {
+      "path": "assets/project-styles.css",
+      "bytes": 234701,
+      "sha256": "74a792b8d2fdc60a3358dbca10275ef389462d403c4da963330ca7ac30617139"
+    },
+    {
+      "path": "assets/rectangle-reveal-test/frame-14-image36.png",
+      "bytes": 45891,
+      "sha256": "9de91438aac48105a9c1421679fdd9ea6cdbf72dc02eae3a5f54439bbe08aa53"
+    },
+    {
+      "path": "assets/rectangle-reveal-test/inter-regular.ttf",
+      "bytes": 324820,
+      "sha256": "1b08e7fc267a5c7e1d614100f604b83e7e8a0be241f0f288faa2b3ac93a683ba"
+    },
+    {
+      "path": "assets/wireframe-10/circular-study.png",
+      "bytes": 12264055,
+      "sha256": "d863d0c5a65b3a2a4c9e18554155f3fe22e3656750360a1acca6d21ce6f7d1bc"
+    },
+    {
+      "path": "assets/wireframe-10/hypersquare-home.gif",
+      "bytes": 1442298,
+      "sha256": "f747768b3a2ca5708d4750fcff5d718f1613f4fef2b41c9cb3bbf7bb709bf48e"
+    },
+    {
+      "path": "assets/wireframe-10/hypersquare-home.png",
+      "bytes": 18770,
+      "sha256": "c2ed8c69e8e29db5817d4c58a749b4dbaf8a773a13bf75b9613a686aaa2ec52d"
+    },
+    {
+      "path": "assets/wireframe-10/hypersquare.png",
+      "bytes": 101899,
+      "sha256": "b0bb0e7049ddd46427b2f3c2b8bc55f558782bf8ffaf15e7cf093e5a4c584bc6"
+    },
+    {
+      "path": "assets/wireframe-10/identity.png",
+      "bytes": 9822,
+      "sha256": "d1314e50c3612cd9245e1264a62237fe55e9a5ecaf1dc09229a75cf61613f40f"
+    },
+    {
+      "path": "assets/wireframe-10/modules.png",
+      "bytes": 1776283,
+      "sha256": "2daaf4bf4b6713be4f48ad367e45200aefbc26f20277fe6308b2c5616d2548cd"
+    },
+    {
+      "path": "assets/wireframe-10/nmdp.png",
+      "bytes": 32747,
+      "sha256": "ca0988a8d592024f8cda6f13b715dc1d0a53c3858ae0cc3d90e45c858d18ee3e"
+    },
+    {
+      "path": "assets/wireframe-10/pattern-overlay.png",
+      "bytes": 51862,
+      "sha256": "07b03a04c5e3fde07f7d37d87ee8deb3ccf34d57d7f03c7c5773e9fafd7b28ef"
+    },
+    {
+      "path": "assets/wireframe-10/pattern.png",
+      "bytes": 612952,
+      "sha256": "08a554444ed78d251934cb3afe4e24cc59eb6255166750eb4fdabaaea032ac2e"
+    },
+    {
+      "path": "assets/wireframe-10/scanner.png",
+      "bytes": 2800188,
+      "sha256": "209ce6998b593c8d7d109fe599a1ef2572fc11bc5beb6b090bf73bd1717ea636"
+    },
+    {
+      "path": "assets/wireframe-11/untitled25.png",
+      "bytes": 88078,
+      "sha256": "19ae2a8d8fee3c698e99d197c89ce1411426f62942319baca213eb32cd71371d"
+    },
+    {
+      "path": "assets/wireframe-12/image33.png",
+      "bytes": 126451,
+      "sha256": "e5eac52399297d08335567131feb8bb4f1f279dd7b5ab73608a356f67a8cbf78"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage11.png",
+      "bytes": 53773,
+      "sha256": "bb216bfcda333ae72593798bbee7c00f7656cfd388e80bcd80dcdea654aa22b5"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage15.png",
+      "bytes": 19121,
+      "sha256": "b961cced5df1905593818b0c0916dc37b7750a5efefece851138dedd0d6b3253"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage16.png",
+      "bytes": 84966,
+      "sha256": "a7544bcfa892745a4e1a1c7ae1b81697b0a875801953cfbb8302947e463116d2"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage19.png",
+      "bytes": 278165,
+      "sha256": "09a3a22bfef0349ab65b88707b2d07fe123fba2b1f6cc822680bc26c32c0c290"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage21.png",
+      "bytes": 282859,
+      "sha256": "457008534b6524ea71319078dbc9a0c508d0815522ce4135fa26c9e3af1f3f1e"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage26.png",
+      "bytes": 101899,
+      "sha256": "b0bb0e7049ddd46427b2f3c2b8bc55f558782bf8ffaf15e7cf093e5a4c584bc6"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage35.png",
+      "bytes": 12264055,
+      "sha256": "d863d0c5a65b3a2a4c9e18554155f3fe22e3656750360a1acca6d21ce6f7d1bc"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage36.png",
+      "bytes": 45891,
+      "sha256": "9de91438aac48105a9c1421679fdd9ea6cdbf72dc02eae3a5f54439bbe08aa53"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage37.png",
+      "bytes": 2800188,
+      "sha256": "209ce6998b593c8d7d109fe599a1ef2572fc11bc5beb6b090bf73bd1717ea636"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage38.png",
+      "bytes": 1776283,
+      "sha256": "2daaf4bf4b6713be4f48ad367e45200aefbc26f20277fe6308b2c5616d2548cd"
+    },
+    {
+      "path": "assets/wireframe-16/imgImage9.png",
+      "bytes": 512069,
+      "sha256": "02603d9fb62eef8fbc26edf38fe537f36743a4c7839c296846ba4fa9b07ab540"
+    },
+    {
+      "path": "assets/wireframe-16/imgUntitled25.png",
+      "bytes": 88078,
+      "sha256": "19ae2a8d8fee3c698e99d197c89ce1411426f62942319baca213eb32cd71371d"
+    },
+    {
+      "path": "assets/wireframe-4/image-11.png",
+      "bytes": 53773,
+      "sha256": "bb216bfcda333ae72593798bbee7c00f7656cfd388e80bcd80dcdea654aa22b5"
+    },
+    {
+      "path": "assets/wireframe-4/image-15.png",
+      "bytes": 19121,
+      "sha256": "b961cced5df1905593818b0c0916dc37b7750a5efefece851138dedd0d6b3253"
+    },
+    {
+      "path": "assets/wireframe-4/image-19.png",
+      "bytes": 278165,
+      "sha256": "09a3a22bfef0349ab65b88707b2d07fe123fba2b1f6cc822680bc26c32c0c290"
+    },
+    {
+      "path": "assets/wireframe-4/image-20.png",
+      "bytes": 101899,
+      "sha256": "b0bb0e7049ddd46427b2f3c2b8bc55f558782bf8ffaf15e7cf093e5a4c584bc6"
+    },
+    {
+      "path": "assets/wireframe-4/image-21.png",
+      "bytes": 282859,
+      "sha256": "457008534b6524ea71319078dbc9a0c508d0815522ce4135fa26c9e3af1f3f1e"
+    },
+    {
+      "path": "assets/wireframe-4/image-22.png",
+      "bytes": 12307,
+      "sha256": "0e459df5deeef4197dfce19033ea5b0d63ba01cd96c23334e4eb589f8b825aab"
+    },
+    {
+      "path": "assets/wireframe-4/image-9.png",
+      "bytes": 512069,
+      "sha256": "02603d9fb62eef8fbc26edf38fe537f36743a4c7839c296846ba4fa9b07ab540"
+    },
+    {
+      "path": "assets/wireframe-4/inter-medium.ttf",
+      "bytes": 325304,
+      "sha256": "8c883f63b2c4157d997319f2c8bc6995ed4357ef371940d31ca159004a4aae63"
+    },
+    {
+      "path": "assets/wireframe-4/inter.css",
+      "bytes": 229,
+      "sha256": "62921996286e66d523b5b5c150d58246b7dd2b564101e3f957a87756149f1ef2"
+    },
+    {
+      "path": "block-sketch-motion-preview.html",
+      "bytes": 1456,
+      "sha256": "05b67df67b5e7de098c2a58cf29a2ca7da5180aa7dabb2574cd52530842d4230"
+    },
+    {
+      "path": "case-study-flow.css",
+      "bytes": 6581,
+      "sha256": "84bc9be43d0976d833221f821546fdffc45da862b5b83f2a64b8ef74719b3285"
+    },
+    {
+      "path": "case-study-flow.js",
+      "bytes": 2826,
+      "sha256": "107ae66d419452c4fc7a190f434baf1d40124725107d71f40fda26f5b0ad7480"
+    },
+    {
+      "path": "design-projects.js",
+      "bytes": 1965,
+      "sha256": "cef1e61b77798977a789d89cd4f31a5470bd3fd9156a347a23a0568e26c7d0de"
+    },
+    {
+      "path": "design-reveal.js",
+      "bytes": 13596,
+      "sha256": "74e589ab0b871be24328bd85d8a7d591f1331af07f0f142c0072ced6901e2606"
+    },
+    {
+      "path": "design-stack-test.html",
+      "bytes": 361,
+      "sha256": "ce17aeba71a45adab86f5ff2a564ad9d5c9516bdddd47e78d498c07a28e2ad7b"
+    },
+    {
+      "path": "design-tour-test.html",
+      "bytes": 361,
+      "sha256": "ce17aeba71a45adab86f5ff2a564ad9d5c9516bdddd47e78d498c07a28e2ad7b"
+    },
+    {
+      "path": "directory.css",
+      "bytes": 2056,
+      "sha256": "50f253983540522982bfe2a2dd54fb07f42ff90a8039cf02cfd9dd214ca418c9"
+    },
+    {
+      "path": "directory.js",
+      "bytes": 1343,
+      "sha256": "a4f407faaf69b4180dae6cf8247487bad7611b5633bd9e5dd480d448d361a371"
+    },
+    {
+      "path": "flip-case-study.css",
+      "bytes": 11193,
+      "sha256": "09f2aeb5b5baebea8de6a29afa2bd6647506279ced6f0b0adbb6013e697317d2"
+    },
+    {
+      "path": "flip-case-study.js",
+      "bytes": 1494,
+      "sha256": "89ab6782d3a1cbb57bd1a950d507797a01def9f767eaf5515588a1fc7780ea1c"
+    },
+    {
+      "path": "hypersquare-case-study.css",
+      "bytes": 10983,
+      "sha256": "ae7ec6943a9010ff905a735f5c7f87d9b6259454cb387fd6e6d647458e630c8b"
+    },
+    {
+      "path": "hypersquare-case-study.js",
+      "bytes": 1525,
+      "sha256": "8a375a4db2534af27f1ce043f61c36f8b91dbe04a2ebea98359c1b7425f6e6ad"
+    },
+    {
+      "path": "index.html",
+      "bytes": 11586,
+      "sha256": "fe790d91209d7eb38287c4b15552949a108bda9ed6e817afa123e1eb033e5fa0"
+    },
+    {
+      "path": "name-scroll.js",
+      "bytes": 3739,
+      "sha256": "41840918ada5c18ce2f87c642ced1b21624b1576dee5bd197bc1a0af6a1f8614"
+    },
+    {
+      "path": "nmdp-case-study.css",
+      "bytes": 5591,
+      "sha256": "aaa163a7fd7a60e8bc7d6869e946b002811894aa7b772e87820b1157dc0056b1"
+    },
+    {
+      "path": "nmdp-case-study.js",
+      "bytes": 491,
+      "sha256": "b66c67b84c252a4108cbcd135c31cb297eaca081ebf4b8deb52cf8297d42a409"
+    },
+    {
+      "path": "pattern.png",
+      "bytes": 151099,
+      "sha256": "a5f0954b5071139205e8bec5ca780daf255da78e40e51bdb7ab7e9ae3686b247"
+    },
+    {
+      "path": "play-pixels-data.js",
+      "bytes": 10820,
+      "sha256": "49da7d822b510f6cf15f5641a4a54ccd57748109efd302024f9b7ab997667689"
+    },
+    {
+      "path": "play-pixels.css",
+      "bytes": 2824,
+      "sha256": "2bd84bf4bbf965eb748e16dd513064d84131a412bb43a4056c2767a1c54b17c0"
+    },
+    {
+      "path": "play-pixels.js",
+      "bytes": 7414,
+      "sha256": "bf3cf00efd1184d460aaf41f3422e5fdaf13e65b9bf748bff77f6ab89b8a4572"
+    },
+    {
+      "path": "play-v1.css",
+      "bytes": 7212,
+      "sha256": "1440ae914bdc6fda7f7368237f925a2c889d1311cfbe8c1f468f7bbac969f849"
+    },
+    {
+      "path": "play-v1.html",
+      "bytes": 2027,
+      "sha256": "8d3e18e7a21e2d6635f71ffc97fa975efd47cd53c7dd8bffc9f40cac70e55fc3"
+    },
+    {
+      "path": "play-v1.js",
+      "bytes": 11173,
+      "sha256": "51314df789bedddc9d58fbf496d633ce6d22e14e99caabb0af9e85d924444088"
+    },
+    {
+      "path": "play-v2.html",
+      "bytes": 3147,
+      "sha256": "47e86453682b8671596d79efe20ba657019e8a4bec567e3cadd4539b22d2cf8b"
+    },
+    {
+      "path": "playground.css",
+      "bytes": 7231,
+      "sha256": "af1d4dd1b62876f82b13f8ea645a2588cd1a9a214e663f95e7b550e5daba8943"
+    },
+    {
+      "path": "playground.html",
+      "bytes": 402,
+      "sha256": "cdc5ff01bf2645b5e21d984f23b7519a56882ca98357896b453dff093dcb44ed"
+    },
+    {
+      "path": "playground.js",
+      "bytes": 10852,
+      "sha256": "d70ed44bc8d7a8ff927c9c5e091b8540368d26e45b9b58b52393d48fe37e6f35"
+    },
+    {
+      "path": "project-block-sketch.html",
+      "bytes": 13461,
+      "sha256": "2d6600840cd8170f8dcac60f86d1f43ac93c60cd94dd504ec4e30e1e8454a366"
+    },
+    {
+      "path": "project-block.html",
+      "bytes": 3199,
+      "sha256": "3907a610cbf4eab9d0876ad2382c25910dbfb3994f57135868d54e097a5130d6"
+    },
+    {
+      "path": "project-embodied-cognition.html",
+      "bytes": 14919,
+      "sha256": "5f597ccfc5b92de62aa86db303de845b4d77901da4a00ed1551c4afea5fd566e"
+    },
+    {
+      "path": "project-flip.html",
+      "bytes": 16135,
+      "sha256": "60cbfbfefb3c2e14fcaa1cbd311ffb1e9d7ce4b8042c3a074cbbaa59483ed44c"
+    },
+    {
+      "path": "project-hypersquare.html",
+      "bytes": 16047,
+      "sha256": "5aa8a555b5f422211ee5c8f97709456ee9dd2dee1e51924df62e9f7c69b44001"
+    },
+    {
+      "path": "project-navigation.js",
+      "bytes": 6221,
+      "sha256": "963fcba68a08190164f215cb9bede4ebcc7b6eb4f660b30b61e3667512f4e778"
+    },
+    {
+      "path": "project-nmdp.html",
+      "bytes": 11809,
+      "sha256": "e143fe51949d405eab5aabf46b6d5e389d9f47e0a998396b64072a59bc06fee5"
+    },
+    {
+      "path": "project-page.css",
+      "bytes": 1848,
+      "sha256": "a88d9faaa3a1aa0dde936743db610dff576f26ab9d87fb5646b481dedf8b0918"
+    },
+    {
+      "path": "project-page.js",
+      "bytes": 5652,
+      "sha256": "2a0968e12095fa4528c3218bcd238ce4b0907edba071c9102a375b3f23a4b69b"
+    },
+    {
+      "path": "project-sketch-a-home.html",
+      "bytes": 15043,
+      "sha256": "59b5c845cbf237c040557c4e9d47f3f1a9a4fe8226b08cd354cdfa1a93ecbde0"
+    },
+    {
+      "path": "project-you-me-we-it.html",
+      "bytes": 30825,
+      "sha256": "e8fb67ee998e8d1365f2cc2ef72bd515c0266b0a02c5ac32dcc7475e184db64d"
+    },
+    {
+      "path": "rectangle-reveal-test-preview.jpg",
+      "bytes": 36443,
+      "sha256": "1495abbcde9ae8d38c331cda86ab35d4d2eb4a1f97c2a7ac423886e54e3da1a9"
+    },
+    {
+      "path": "rectangle-reveal-test.css",
+      "bytes": 3004,
+      "sha256": "d3595538667d59c60d685b0b187f8638d5b711b0f390a83bd2bb27614e51decd"
+    },
+    {
+      "path": "rectangle-reveal-test.html",
+      "bytes": 2593,
+      "sha256": "bb2c2eb80a90d00b089020c02d722754eef4936acdc3914ed92e166ba6e8cdf9"
+    },
+    {
+      "path": "rectangle-reveal-test.js",
+      "bytes": 13576,
+      "sha256": "9b3206305189b3c7845baab34764149b863fd72a631c4111166e0c5dd89dbe0f"
+    },
+    {
+      "path": "resume.pdf",
+      "bytes": 81180,
+      "sha256": "b004dc561ce2002cdd659993abef859fd4462b5b12e923528ada50b002583580"
+    },
+    {
+      "path": "scrolling-v3.css",
+      "bytes": 7962,
+      "sha256": "ed12cb7d1d7003cdf8eda695682907bfcd9e27f8e8713fd819e275ee6638e78b"
+    },
+    {
+      "path": "scrolling-v3.html",
+      "bytes": 1363,
+      "sha256": "fac33e81d090d1e182783c8ec0634768cd05af60bc46b99ebf05b81daa98d2cb"
+    },
+    {
+      "path": "scrolling-v3.js",
+      "bytes": 21745,
+      "sha256": "cfa6baf2caf12b27b89a08451506444263bc9ddd9ae0badb31670522412b1aa6"
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 1229,
+      "sha256": "1cc06854ea7788270e4f087981814f493120a90f480e986b341fd5e6478f8e30"
+    },
+    {
+      "path": "site-navigation.css",
+      "bytes": 6682,
+      "sha256": "892ba9232727e75d16b724d5d49b4e0129ac83260444e4ed1a2971bbd044436a"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 7624,
+      "sha256": "ba2e0e33935c3545bc6820dd8d0a27a889cfb765388089cd363b76d13b663a52"
+    }
+  ],
+  "external_media_urls": [
+    "https://github.com/vickyyan-rgb/vickyyan-rgb.github.io/releases/download/media-v1/block-sketch.mp4",
+    "https://github.com/vickyyan-rgb/vickyyan-rgb.github.io/releases/download/media-v1/embodied-cognition.mp4",
+    "https://github.com/vickyyan-rgb/vickyyan-rgb.github.io/releases/download/media-v1/sketch-a-home.mp4",
+    "https://github.com/vickyyan-rgb/vickyyan-rgb.github.io/releases/download/media-v1/you-me-we-it-prototype.mp4",
+    "https://vickytongyan.com/projects/block-process.png",
+    "https://vickytongyan.com/projects/block-sketch-case-study/ai-translation-poster.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/ai-translation.mp4",
+    "https://vickytongyan.com/projects/block-sketch-case-study/assembly-poster.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/assembly.mp4",
+    "https://vickytongyan.com/projects/block-sketch-case-study/blocks-detail.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/blocks-overview.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/electronics.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/final-installation.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/final-interaction.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/final-scanner.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/hardware-layout.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/logic-diagram.png",
+    "https://vickytongyan.com/projects/block-sketch-case-study/opening.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/physical-digital.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/scanner-build.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/scanner-closeup.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/scanner-demo-poster.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/scanner-demo.mp4",
+    "https://vickytongyan.com/projects/block-sketch-case-study/scanner-exploded.png",
+    "https://vickytongyan.com/projects/block-sketch-case-study/storyboard.jpg",
+    "https://vickytongyan.com/projects/block-sketch-case-study/workbench-demo-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/final/audience-interaction.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/final/blob-community.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/final/final-field.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/final/opening-installation.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/interaction-storyboard.png",
+    "https://vickytongyan.com/projects/embodied-case-study/logic-diagram.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/blob-pulse-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/blob-pulse.mp4",
+    "https://vickytongyan.com/projects/embodied-case-study/process/body-tracking-boundary-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/body-tracking-boundary.mp4",
+    "https://vickytongyan.com/projects/embodied-case-study/process/body-tracking-collision-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/body-tracking-collision.mp4",
+    "https://vickytongyan.com/projects/embodied-case-study/process/hand-prototype-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/hand-prototype.mp4",
+    "https://vickytongyan.com/projects/embodied-case-study/process/tracking-contribution-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/tracking-contribution.mp4",
+    "https://vickytongyan.com/projects/embodied-case-study/process/tracking-test-poster.jpg",
+    "https://vickytongyan.com/projects/embodied-case-study/process/tracking-test.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/final-ai-room.png",
+    "https://vickytongyan.com/projects/sketch-a-room/final-physical-1.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/final-physical-2.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/interaction-instructions.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/logic-diagram-white.png",
+    "https://vickytongyan.com/projects/sketch-a-room/opening.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/interaction-231551.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/interaction-201305.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/interaction-201641.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/interaction-202853.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/interaction-231551.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/proto-1.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/proto-2.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/proto-3.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/proto-4.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/posters/proto-5.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/proto-1.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/proto-2.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/proto-3.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/proto-4.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/prototypes/proto-5.mp4",
+    "https://vickytongyan.com/projects/sketch-a-room/site-context.jpg",
+    "https://vickytongyan.com/projects/sketch-a-room/storyboard.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/arduino-diagram.png",
+    "https://vickytongyan.com/projects/you-me-case-study/digital-iterations/first-draft.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/digital-iterations/recording-2025-09-30.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/digital-iterations/recording-2025-10-01.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/digital-iterations/second-draft.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication-demonstration.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/acrylic-installation.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/acrylic-laser-test.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/acrylic-sensor-test.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/fabrication-angle.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/fabrication-front.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/fabrication-hero.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/fabrication-profile.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/fabrication-rear.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/plywood-foil-assembled.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/plywood-foil-components.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/fabrication/plywood-foil-open.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/feeling.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/final/cafe-installation.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/final/coaster-detail.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/final/projection-detail.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/final/table-overhead.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/installation-overview.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/installation-screen.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/installation-table.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/interaction-instructions.png",
+    "https://vickytongyan.com/projects/you-me-case-study/placing.png",
+    "https://vickytongyan.com/projects/you-me-case-study/process/arduino-tinkercad.png",
+    "https://vickytongyan.com/projects/you-me-case-study/process/both-hot-poster.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/both-hot.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/process/design-logic-v2.png",
+    "https://vickytongyan.com/projects/you-me-case-study/process/different-poster.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/different.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/process/hot-and-cold-poster.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/hot-and-cold.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/process/sensor-layout.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/table-assembly.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/table-elevation.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/together-poster.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/process/together.mp4",
+    "https://vickytongyan.com/projects/you-me-case-study/prototype.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/scope-installation-sketch-v2.png",
+    "https://vickytongyan.com/projects/you-me-case-study/scope-social-distance-v2.png",
+    "https://vickytongyan.com/projects/you-me-case-study/sensing.png",
+    "https://vickytongyan.com/projects/you-me-case-study/sensor-hardware.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/site.jpg",
+    "https://vickytongyan.com/projects/you-me-case-study/thermal-signature.jpg",
+    "https://vickyyan-rgb.github.io/projects/block-sketch-case-study/workbench-demo.mp4",
+    "https://vickyyan-rgb.github.io/projects/sketch-a-room/prototypes/interaction-201305.mp4",
+    "https://vickyyan-rgb.github.io/projects/sketch-a-room/prototypes/interaction-201641.mp4",
+    "https://vickyyan-rgb.github.io/projects/sketch-a-room/prototypes/interaction-202853.mp4"
+  ],
+  "excluded_non_site_files": [
+    "assets/fonts/inter-LICENSE.txt",
+    "assets/nmdp/cluster map.txt",
+    "assets/nmdp/dot vote.txt",
+    "assets/nmdp/Invitation Vicky Yan.txt",
+    "assets/nmdp/NMDP_Frame_Your_Design_Challenge_Vicky Yan.txt",
+    "assets/nmdp/NMDP_Heuristic_Evaluation_Vicky Yan.txt",
+    "assets/nmdp/poster NMDP final.txt",
+    "assets/nmdp/qr code NMDP.txt",
+    "assets/nmdp/Scrolling.txt",
+    "assets/nmdp/sketches.txt",
+    "assets/nmdp/Storyboard-Template(1).txt",
+    "assets/nmdp/Studio Foundation Critique.txt",
+    "frame10-full-check.png",
+    "frame10-reveal-check.png",
+    "frame10-underlay-check.png",
+    "gallery-end-check.png",
+    "gallery-start-check.png",
+    "hover-final-check.png",
+    "hover-modules-check.png",
+    "hover-scanner-check.png",
+    "landing-smaller-check.png",
+    "local-preview-server.err.log",
+    "local-preview-server.log",
+    "preview.stderr.log",
+    "preview.stdout.log",
+    "prototype-server.stderr.log",
+    "prototype-server.stdout.log",
+    "rectangle-test-server.err.log",
+    "rectangle-test-server.log"
+  ]
+}

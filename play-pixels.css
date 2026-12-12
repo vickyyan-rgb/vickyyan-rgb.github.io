@@ -1,0 +1,104 @@
+.play-pixel-grid {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  isolation: isolate;
+  user-select: none;
+}
+
+.play-pixel {
+  position: absolute;
+  display: block;
+  width: var(--pixel-size);
+  aspect-ratio: 1;
+  left: var(--pixel-x);
+  top: var(--pixel-y);
+  transform: translate(-50%, -50%);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+/* Keep the click target stable while only the visible square changes size. */
+.play-pixel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #000;
+  transform: scale(var(--neighbor-scale, 1));
+  transition: transform 160ms cubic-bezier(.2, .8, .2, 1);
+  pointer-events: none;
+}
+
+/* Enlarge only the hit area of the very small center pixels. */
+.play-pixel::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 24px);
+  height: max(100%, 24px);
+  transform: translate(-50%, -50%);
+}
+
+.play-pixel:focus-visible { outline: 1px solid #000; outline-offset: 6px; }
+
+.pixel-category {
+  position: absolute;
+  z-index: 1;
+  font: 400 clamp(11px, .82vw, 15px)/1.2 'Directory Inter', Arial, sans-serif;
+  letter-spacing: .055em;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.pixel-category--architecture { left: 2.086%; top: 4.51%; transform: translateY(calc(-100% - 20px)); }
+.pixel-category--computational { right: 2.03%; top: 4.284%; transform: translateY(calc(-100% - 20px)); }
+.pixel-category--film { left: 2.03%; top: 95.83%; transform: translateY(20px); }
+.pixel-category--design { right: 2.03%; top: 95.94%; transform: translateY(20px); }
+
+.pixel-preview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--preview-size, 0px);
+  z-index: 9;
+  margin: 0;
+  pointer-events: none;
+  transform-origin: top left;
+  user-select: none;
+  visibility: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.pixel-preview.is-visible { visibility: visible; opacity: 1; }
+.pixel-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: #fff;
+  box-shadow: 0 3px 12px #00000018;
+}
+.pixel-preview figcaption {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: max-content;
+  max-width: 180px;
+  transform: translateX(-50%);
+  padding: 8px 0 0;
+  text-align: center;
+  font: 400 11px/1.35 'Directory Inter', Arial, sans-serif;
+}
+.pixel-preview figcaption span { background: #fff; box-shadow: 0 0 0 3px #fff; }
+
+@media (max-width: 700px) {
+  .pixel-category { font-size: 10px; letter-spacing: 0; }
+  .pixel-category--architecture, .pixel-category--computational { transform: translateY(calc(-100% - 16px)); }
+  .pixel-category--film, .pixel-category--design { transform: translateY(16px); }
+  .pixel-preview figcaption { font-size: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .play-pixel::before { transition: none; }
+}

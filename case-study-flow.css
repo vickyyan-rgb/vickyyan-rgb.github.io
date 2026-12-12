@@ -1,0 +1,114 @@
+.case-reading-progress{position:fixed;left:0;bottom:0;width:100%;height:3px;z-index:100;pointer-events:none;background:transparent}.case-reading-progress>span{display:block;width:100%;height:100%;background:#000;transform:scaleX(0);transform-origin:left center}.project-dark .case-reading-progress>span{background:#fff}.flow-reading{width:min(900px,88%);margin:90px auto;color:inherit;grid-column:1/-1}.flow-reading h2{font-size:clamp(28px,3.1vw,44px);line-height:1.22;letter-spacing:-.035em;font-weight:400;margin:22px 0 28px}.flow-reading p{font-size:17px;line-height:1.8;opacity:.76;max-width:780px}.flow-reading h3{font-size:22px;font-weight:400;line-height:1.4;margin-top:34px}.flow-eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.6}.flow-nav{display:flex;flex-wrap:wrap;gap:12px 25px;width:min(1000px,94%);margin:20px auto 50px;padding:24px 0;border-block:1px solid #8885;grid-column:1/-1}.flow-nav a{color:inherit;text-decoration:none;font-size:12px;line-height:1.8;opacity:.65}.flow-nav a:hover,.flow-nav a:focus-visible{opacity:1}.project-page-heading:has(.flow-dek){display:grid;grid-template-columns:1fr auto;align-items:end}.project-page-heading .flow-dek{grid-row:2;grid-column:1/-1;text-transform:none;font-size:clamp(17px,2vw,24px);line-height:1.5;letter-spacing:-.02em;opacity:.65;max-width:800px}.project-page-heading>p:not(.flow-dek){grid-column:2;grid-row:1}[data-flow-heading],#flow-challenge,#flow-reflection{scroll-margin-top:145px}[data-flow-heading]{font-size:clamp(20px,2.2vw,32px)!important;line-height:1.35!important;letter-spacing:-.025em!important}.flow-motion .flow-reveal{opacity:0;transform:translateY(24px);transition:opacity 750ms ease,transform 750ms cubic-bezier(.2,.7,.2,1)}.flow-motion .flow-reveal.is-visible{opacity:1;transform:none}@media(max-width:700px){.flow-reading{width:94%;margin:60px auto}.flow-nav{gap:12px 18px}.flow-reading p{font-size:16px}.project-page-heading:has(.flow-dek){display:flex;align-items:flex-start}.project-page-heading .flow-dek{order:2}}@media(prefers-reduced-motion:reduce){.flow-motion .flow-reveal{opacity:1;transform:none;transition:none}}@media print{.case-reading-progress,.flow-nav{display:none}.flow-motion .flow-reveal{opacity:1;transform:none}}
+
+/* Persistent chapter navigation shared by every case study, including NMDP. */
+body.case-with-chapters { --case-rail-space: 220px; }
+body.case-with-chapters .project-page-main { margin-left: var(--case-rail-space); }
+body .case-chapter-rail {
+  position: fixed;
+  z-index: 25;
+  left: 28px;
+  top: max(calc(var(--site-navigation-height, 124px) + 24px), 30vh);
+  width: calc(var(--case-rail-space) - 52px);
+  height: auto;
+  min-height: 0;
+  max-height: calc(100dvh - max(calc(var(--site-navigation-height, 124px) + 24px), 30vh) - 24px);
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: #080808;
+  font-family: 'Navigation Inter', Arial, sans-serif;
+}
+body .case-chapter-rail a {
+  display: block;
+  flex-shrink: 0;
+  padding: 9px 0;
+  font-size: 11px;
+  font-weight: 300;
+  line-height: 1.6;
+  letter-spacing: .035em;
+  text-decoration: none;
+  color: inherit;
+  opacity: .6;
+}
+body .case-chapter-rail a:is(:hover, :focus-visible, [aria-current="location"]) { opacity: 1; color: inherit; }
+body .case-chapter-rail a[aria-current="location"] { font-weight: 600; }
+body .case-chapter-rail a:focus-visible { outline: 1px solid currentColor; outline-offset: -1px; }
+body.project-dark .case-chapter-rail,
+body.project-dark > .site-header { background: #000; color: #fff; }
+body.project-dark > .site-header nav { background: #000; box-shadow: 0 0 0 10px #000; color: #fff; }
+body.project-dark > .site-header a { color: #fff; }
+@media (max-width: 1000px) {
+  body.case-with-chapters { --case-rail-space: 160px; }
+  body .case-chapter-rail { left: 18px; width: calc(var(--case-rail-space) - 36px); }
+}
+@media (max-width: 600px) {
+  body.case-with-chapters { --case-rail-space: 100px; }
+  body .case-chapter-rail { left: 12px; width: 78px; top: calc(var(--site-navigation-height, 107px) + 24px); max-height: calc(100dvh - var(--site-navigation-height, 107px) - 48px); gap: 6px; }
+  body .case-chapter-rail a { font-size: 10px; line-height: 1.5; letter-spacing: 0; padding: 8px 0; overflow-wrap: anywhere; }
+}
+@media print {
+  body .case-chapter-rail { display: none; }
+  body.case-with-chapters .project-page-main { margin-left: 0; }
+}
+
+/* Reveal video controls on click; keep the picture clear while it loops. */
+.case-video-player { position: relative; }
+.case-video-player > video { display: block; width: 100%; cursor: pointer; }
+.case-video-player .video-controls {
+  position: absolute; inset: auto 0 0; z-index: 2;
+  display: grid; grid-template-columns: minmax(0,1fr) auto 28px;
+  gap: 10px; align-items: center; padding: 12px;
+  color: #fff; background: linear-gradient(transparent, #0009);
+  opacity: 0; pointer-events: none; transition: opacity 180ms ease;
+}
+.case-video-player .video-controls input { width: 100%; min-width: 0; accent-color: #fff; }
+.case-video-player .video-time { font: 11px/1.5 'Navigation Inter', Arial, sans-serif; }
+.case-video-player .video-control { color: #fff; border: 0; cursor: pointer; }
+.case-video-player .video-controls .video-control { padding: 3px; background: transparent; }
+.case-video-player .video-control svg { display: block; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+.case-video-player > .video-center-toggle {
+  position: absolute; z-index: 3; left: 50%; top: 50%; transform: translate(-50%,-50%);
+  display: grid; place-items: center; width: 64px; height: 64px;
+  border-radius: 50%; padding: 18px; background: #0006;
+  opacity: 0; pointer-events: none; transition: opacity 180ms ease;
+}
+.case-video-player > .video-center-toggle svg { width: 28px; height: 28px; }
+.case-video-player.controls-shown :is(.video-controls, .video-center-toggle),
+.case-video-player:focus-within :is(.video-controls, .video-center-toggle) { opacity: 1; pointer-events: auto; }
+body .case-study-loop > span {
+  top: 50%; left: 50%; bottom: auto; right: auto; transform: translate(-50%,-50%);
+  opacity: 0; pointer-events: none;
+}
+body .case-study-loop.controls-shown > span,
+body .case-study-loop:focus-visible > span { opacity: 1; }
+.video-panel .case-video-player { width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  .case-video-player :is(.video-controls, .video-center-toggle) { transition: none; }
+}
+
+/* At-a-glance summary and key decisions, shared by the installation case studies. */
+.cs-glance{width:min(1000px,88%);margin:10px auto 90px;grid-column:1/-1;color:inherit}
+.cs-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px 32px;margin:0 0 44px;padding:26px 0;border-block:1px solid #8885}
+.cs-facts div{min-width:0}
+.cs-facts dt,.cs-tldr span,.cs-decisions .cs-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.55;margin:0 0 8px}
+.cs-facts dd{margin:0;font-size:14px;line-height:1.6;opacity:.85}
+.cs-tldr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.cs-tldr p{margin:0;font-size:17px;line-height:1.65;letter-spacing:-.01em}
+.cs-decisions{grid-column:1/-1}
+.cs-decisions ol{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0;counter-reset:cs}
+.cs-decisions li{counter-increment:cs;display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px;padding:30px 0;border-top:1px solid #8885}
+.cs-decisions li::before{content:counter(cs,decimal-leading-zero);font-size:12px;letter-spacing:.08em;opacity:.5;padding-top:8px}
+.cs-decisions li h3{margin:0 0 14px!important;font-size:22px}
+.cs-decisions li p{margin:0 0 10px;font-size:16px;line-height:1.7}
+.cs-decisions li p:last-child{margin-bottom:0}
+.cs-decisions li > div{min-width:0}
+.cs-reflect-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px;margin-top:10px}
+.cs-reflect-grid h3{margin-top:24px!important}
+@media(max-width:800px){.cs-tldr,.cs-reflect-grid{grid-template-columns:1fr;gap:26px}.cs-decisions li{grid-template-columns:1fr}.cs-decisions li::before{padding:0 0 8px}}
